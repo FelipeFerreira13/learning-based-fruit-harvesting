@@ -1,8 +1,0 @@
-[35m[1mConsolidate compiler generated dependencies of target definition[0m
-[ 25%] Built target procedures
-[ 50%] Built target definition
-[35m[1mConsolidate compiler generated dependencies of target main_task[0m
-[ 62%] [32mBuilding CXX object CMakeFiles/main_task.dir/src/tasks/main_task.cpp.o[0m
-[ 75%] [32m[1mLinking CXX static library libmain_task.a[0m
-[ 75%] Built target main_task
-[ 87%] [32mBuilding CXX object CMakeFiles/main.dir/src/main.cpp.o[0m

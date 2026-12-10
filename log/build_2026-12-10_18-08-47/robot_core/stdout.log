@@ -1,6 +1,0 @@
-[35m[1mConsolidate compiler generated dependencies of target definition[0m
-[ 25%] Built target procedures
-[ 37%] [32mBuilding CXX object CMakeFiles/definition.dir/src/utils/definitions.cpp.o[0m
-[ 50%] [32m[1mLinking CXX static library libdefinition.a[0m
-[ 50%] Built target definition
-[ 62%] [32mBuilding CXX object CMakeFiles/main_task.dir/src/tasks/main_task.cpp.o[0m

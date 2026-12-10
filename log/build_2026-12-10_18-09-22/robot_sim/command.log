@@ -1,4 +1,0 @@
-Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/robot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/robot_sim -- -j16 -l16
-Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/robot_sim -- -j16 -l16
-Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/robot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/felipe/learning-based-fruit-harvesting/build/robot_sim
-Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/felipe/learning-based-fruit-harvesting/build/robot_sim

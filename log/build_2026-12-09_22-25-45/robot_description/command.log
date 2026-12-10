@@ -1,2 +1,0 @@
-Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/robot_description': /usr/bin/cmake /home/felipe/learning-based-fruit-harvesting/src/robot_description -DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/robot_description
-Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/robot_description' returned '1': /usr/bin/cmake /home/felipe/learning-based-fruit-harvesting/src/robot_description -DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/robot_description

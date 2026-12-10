@@ -1,4 +1,0 @@
-Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/utils': /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/utils -- -j16 -l16
-Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/utils' returned '0': /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/utils -- -j16 -l16
-Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/utils': /usr/bin/cmake --install /home/felipe/learning-based-fruit-harvesting/build/utils
-Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/utils' returned '0': /usr/bin/cmake --install /home/felipe/learning-based-fruit-harvesting/build/utils
