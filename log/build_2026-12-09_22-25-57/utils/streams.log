@@ -1,0 +1,302 @@
+[0.015s] Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/utils': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/felipe/learning-based-fruit-harvesting/src/utils -DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/utils
+[0.040s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.165s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.261s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.266s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.276s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.332s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.604s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.753s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.938s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.958s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.960s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.984s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.984s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.984s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.984s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.001s] -- Found PythonExtra: .so  
+[1.086s] -- Configuring done
+[1.119s] -- Generating done
+[1.128s] -- Build files have been written to: /home/felipe/learning-based-fruit-harvesting/build/utils
+[1.136s] Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/utils' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/felipe/learning-based-fruit-harvesting/src/utils -DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/utils
+[1.137s] Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/utils': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/utils -- -j16 -l16
+[1.173s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.182s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.182s] [  6%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[1.190s] [  6%] Built target ament_cmake_python_copy_utils
+[1.392s] [  6%] Built target utils__rs
+[1.395s] running egg_info
+[1.395s] creating utils.egg-info
+[1.395s] writing utils.egg-info/PKG-INFO
+[1.395s] writing dependency_links to utils.egg-info/dependency_links.txt
+[1.395s] writing top-level names to utils.egg-info/top_level.txt
+[1.396s] writing manifest file 'utils.egg-info/SOURCES.txt'
+[1.398s] reading manifest file 'utils.egg-info/SOURCES.txt'
+[1.398s] writing manifest file 'utils.egg-info/SOURCES.txt'
+[1.425s] [  6%] Built target ament_cmake_python_build_utils_egg
+[1.510s] [  8%] [32mBuilding C object CMakeFiles/utils__rosidl_generator_c.dir/rosidl_generator_c/utils/srv/detail/float32__functions.c.o[0m
+[1.510s] [ 10%] [32mBuilding C object CMakeFiles/utils__rosidl_generator_c.dir/rosidl_generator_c/utils/srv/detail/pose__functions.c.o[0m
+[1.510s] [ 12%] [32mBuilding C object CMakeFiles/utils__rosidl_generator_c.dir/rosidl_generator_c/utils/srv/detail/int32__functions.c.o[0m
+[1.528s] [ 12%] Built target utils__cpp
+[1.538s] [ 18%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.539s] [ 18%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.539s] [ 18%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.566s] [ 20%] [32m[1mLinking C shared library libutils__rosidl_generator_c.so[0m
+[1.602s] [ 20%] Built target utils__rosidl_generator_c
+[1.613s] [ 26%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.613s] [ 26%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.613s] [ 26%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.769s] [ 32%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/utils/srv/int32__type_support.cpp.o[0m
+[1.770s] [ 32%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/utils/srv/float32__type_support.cpp.o[0m
+[1.770s] [ 32%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/utils/srv/pose__type_support.cpp.o[0m
+[1.853s] [ 34%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/utils/srv/detail/dds_fastrtps/float32__type_support.cpp.o[0m
+[1.853s] [ 36%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/utils/srv/detail/dds_fastrtps/int32__type_support.cpp.o[0m
+[1.854s] [ 38%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/utils/srv/detail/dds_fastrtps/pose__type_support.cpp.o[0m
+[1.872s] [ 44%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/utils/srv/detail/pose__type_support.cpp.o[0m
+[1.872s] [ 44%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/utils/srv/detail/int32__type_support.cpp.o[0m
+[1.872s] [ 44%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/utils/srv/detail/float32__type_support.cpp.o[0m
+[1.885s] [ 48%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_c.dir/rosidl_typesupport_c/utils/srv/int32__type_support.cpp.o[0m
+[1.885s] [ 48%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_c.dir/rosidl_typesupport_c/utils/srv/float32__type_support.cpp.o[0m
+[1.889s] [ 50%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_c.dir/rosidl_typesupport_c/utils/srv/pose__type_support.cpp.o[0m
+[1.945s] [ 52%] [32m[1mLinking CXX shared library libutils__rosidl_typesupport_c.so[0m
+[1.974s] [ 54%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/utils/srv/detail/int32__type_support_c.cpp.o[0m
+[1.974s] [ 56%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/utils/srv/detail/float32__type_support_c.cpp.o[0m
+[1.976s] [ 58%] [32mBuilding CXX object CMakeFiles/utils__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/utils/srv/detail/pose__type_support_c.cpp.o[0m
+[1.987s] [ 64%] [32mBuilding C object CMakeFiles/utils__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/utils/srv/detail/pose__type_support.c.o[0m
+[1.987s] [ 64%] [32mBuilding C object CMakeFiles/utils__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/utils/srv/detail/int32__type_support.c.o[0m
+[1.989s] [ 64%] [32mBuilding C object CMakeFiles/utils__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/utils/srv/detail/float32__type_support.c.o[0m
+[2.064s] [ 64%] Built target utils__rosidl_typesupport_c
+[2.097s] [ 66%] [32m[1mLinking C shared library libutils__rosidl_typesupport_introspection_c.so[0m
+[2.165s] [ 66%] Built target utils__rosidl_typesupport_introspection_c
+[2.169s] [ 68%] [32m[1mLinking CXX shared library libutils__rosidl_typesupport_cpp.so[0m
+[2.246s] [ 68%] Built target utils__rosidl_typesupport_cpp
+[2.276s] [ 70%] [32mBuilding CXX object CMakeFiles/utils_lib.dir/src/UtilsGeneral.cpp.o[0m
+[2.302s] [ 72%] [32m[1mLinking CXX shared library libutils_lib.so[0m
+[2.364s] [ 72%] Built target utils_lib
+[2.425s] [ 74%] [32m[1mLinking CXX shared library libutils__rosidl_typesupport_fastrtps_c.so[0m
+[2.460s] [ 76%] [32m[1mLinking CXX shared library libutils__rosidl_typesupport_introspection_cpp.so[0m
+[2.469s] [ 78%] [32m[1mLinking CXX shared library libutils__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.500s] [ 78%] Built target utils__rosidl_typesupport_fastrtps_c
+[2.503s] [ 78%] Built target utils__rosidl_typesupport_introspection_cpp
+[2.544s] [ 78%] Built target utils__rosidl_typesupport_fastrtps_cpp
+[2.564s] [ 78%] Built target utils
+[2.583s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.029s] [ 80%] Built target utils__py
+[3.049s] [ 86%] [32mBuilding C object CMakeFiles/utils__rosidl_generator_py.dir/rosidl_generator_py/utils/srv/_int32_s.c.o[0m
+[3.049s] [ 86%] [32mBuilding C object CMakeFiles/utils__rosidl_generator_py.dir/rosidl_generator_py/utils/srv/_pose_s.c.o[0m
+[3.049s] [ 86%] [32mBuilding C object CMakeFiles/utils__rosidl_generator_py.dir/rosidl_generator_py/utils/srv/_float32_s.c.o[0m
+[3.163s] [ 88%] [32m[1mLinking C shared library rosidl_generator_py/utils/libutils__rosidl_generator_py.so[0m
+[3.199s] [ 88%] Built target utils__rosidl_generator_py
+[3.218s] [ 94%] [32mBuilding C object CMakeFiles/utils__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/utils/_utils_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.218s] [ 94%] [32mBuilding C object CMakeFiles/utils__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/utils/_utils_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.218s] [ 94%] [32mBuilding C object CMakeFiles/utils__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/utils/_utils_s.ep.rosidl_typesupport_c.c.o[0m
+[3.313s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/utils/utils_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.314s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/utils/utils_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.320s] [100%] [32m[1mLinking C shared library rosidl_generator_py/utils/utils_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.352s] [100%] Built target utils__rosidl_typesupport_c__pyext
+[3.352s] [100%] Built target utils__rosidl_typesupport_introspection_c__pyext
+[3.361s] [100%] Built target utils__rosidl_typesupport_fastrtps_c__pyext
+[3.378s] Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/utils' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/utils -- -j16 -l16
+[3.379s] Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/utils': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/felipe/learning-based-fruit-harvesting/build/utils
+[3.388s] -- Install configuration: ""
+[3.388s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/ament_index/resource_index/rosidl_interfaces/utils
+[3.388s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils
+[3.388s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/msg
+[3.388s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/msg/rosidl_generator_c__visibility_control.h
+[3.388s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv
+[3.388s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/float32.h
+[3.388s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/int32.h
+[3.388s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail
+[3.389s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__type_support.h
+[3.389s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__functions.c
+[3.389s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__functions.c
+[3.389s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__functions.c
+[3.389s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__struct.h
+[3.389s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__struct.h
+[3.389s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__functions.h
+[3.389s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__type_support.h
+[3.389s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__functions.h
+[3.390s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__type_support.h
+[3.390s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__functions.h
+[3.390s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__struct.h
+[3.390s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/pose.h
+[3.390s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/environment/library_path.sh
+[3.391s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/environment/library_path.dsv
+[3.391s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_generator_c.so
+[3.391s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_generator_c.so" to ""
+[3.391s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils
+[3.391s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/msg
+[3.391s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.391s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv
+[3.392s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail
+[3.392s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__rosidl_typesupport_fastrtps_c.h
+[3.392s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__rosidl_typesupport_fastrtps_c.h
+[3.392s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__rosidl_typesupport_fastrtps_c.h
+[3.392s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_fastrtps_c.so
+[3.392s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_fastrtps_c.so" to ""
+[3.393s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils
+[3.393s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/msg
+[3.393s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.393s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv
+[3.393s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail
+[3.393s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__type_support.c
+[3.393s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__type_support.c
+[3.393s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__rosidl_typesupport_introspection_c.h
+[3.393s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__type_support.c
+[3.393s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__rosidl_typesupport_introspection_c.h
+[3.393s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__rosidl_typesupport_introspection_c.h
+[3.394s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_introspection_c.so
+[3.394s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_introspection_c.so" to ""
+[3.394s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_c.so
+[3.394s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_c.so" to ""
+[3.394s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils
+[3.394s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/msg
+[3.394s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.395s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv
+[3.395s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/int32.hpp
+[3.395s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail
+[3.395s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__traits.hpp
+[3.395s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__struct.hpp
+[3.395s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__type_support.hpp
+[3.395s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__struct.hpp
+[3.395s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__builder.hpp
+[3.396s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__struct.hpp
+[3.396s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__builder.hpp
+[3.396s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__traits.hpp
+[3.396s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__type_support.hpp
+[3.396s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__traits.hpp
+[3.396s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__builder.hpp
+[3.396s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__type_support.hpp
+[3.396s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/float32.hpp
+[3.396s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/pose.hpp
+[3.397s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils
+[3.397s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/msg
+[3.397s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.397s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv
+[3.397s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail
+[3.397s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__rosidl_typesupport_fastrtps_cpp.hpp
+[3.398s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/dds_fastrtps
+[3.398s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__rosidl_typesupport_fastrtps_cpp.hpp
+[3.398s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__rosidl_typesupport_fastrtps_cpp.hpp
+[3.398s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_fastrtps_cpp.so
+[3.398s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.398s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils
+[3.398s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv
+[3.398s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail
+[3.398s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__rosidl_typesupport_introspection_cpp.hpp
+[3.398s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__type_support.cpp
+[3.398s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__type_support.cpp
+[3.398s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/pose__type_support.cpp
+[3.398s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/float32__rosidl_typesupport_introspection_cpp.hpp
+[3.399s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/utils/srv/detail/int32__rosidl_typesupport_introspection_cpp.hpp
+[3.399s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_introspection_cpp.so
+[3.399s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_introspection_cpp.so" to ""
+[3.399s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_cpp.so
+[3.399s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_typesupport_cpp.so" to ""
+[3.400s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/environment/pythonpath.sh
+[3.400s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/environment/pythonpath.dsv
+[3.400s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils-0.0.0-py3.10.egg-info
+[3.400s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.400s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils-0.0.0-py3.10.egg-info/PKG-INFO
+[3.400s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils-0.0.0-py3.10.egg-info/top_level.txt
+[3.401s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.401s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils
+[3.401s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/libutils__rosidl_generator_py.so
+[3.401s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/__init__.py
+[3.401s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/_utils_s.ep.rosidl_typesupport_introspection_c.c
+[3.401s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/utils_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.401s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/utils_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.402s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/_utils_s.ep.rosidl_typesupport_c.c
+[3.402s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/_utils_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.402s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv
+[3.402s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/_float32.py
+[3.402s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/__init__.py
+[3.402s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/_int32.py
+[3.402s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/_float32_s.c
+[3.402s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/_pose_s.c
+[3.402s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/_pose.py
+[3.403s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/_int32_s.c
+[3.403s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/utils_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.438s] Listing '/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils'...
+[3.438s] Compiling '/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/__init__.py'...
+[3.438s] Listing '/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv'...
+[3.438s] Compiling '/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/__init__.py'...
+[3.438s] Compiling '/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/_float32.py'...
+[3.438s] Compiling '/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/_int32.py'...
+[3.438s] Compiling '/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/srv/_pose.py'...
+[3.442s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/utils_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.442s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/utils_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.443s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/utils_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.443s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/utils_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.443s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/utils_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.443s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages/utils/utils_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.444s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_generator_py.so
+[3.444s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils__rosidl_generator_py.so" to ""
+[3.444s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/rust
+[3.444s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/rust/build.rs
+[3.444s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/rust/Cargo.toml
+[3.444s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/rust/src
+[3.444s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/rust/src/srv.rs
+[3.444s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/rust/src/lib.rs
+[3.445s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/rust/src/srv
+[3.445s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/rust/src/srv/rmw.rs
+[3.445s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Float32.idl
+[3.445s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Int32.idl
+[3.445s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Pose.idl
+[3.445s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Float32.srv
+[3.445s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Float32_Request.msg
+[3.445s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Float32_Response.msg
+[3.446s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Int32.srv
+[3.446s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Int32_Request.msg
+[3.446s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Int32_Response.msg
+[3.446s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Pose.srv
+[3.446s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Pose_Request.msg
+[3.446s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/srv/Pose_Response.msg
+[3.446s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include
+[3.446s] -- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils
+[3.447s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/include/utils/UtilsGeneral.h
+[3.447s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils_lib.so
+[3.447s] -- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/utils/lib/libutils_lib.so" to ""
+[3.447s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/ament_index/resource_index/package_run_dependencies/utils
+[3.448s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/ament_index/resource_index/parent_prefix_path/utils
+[3.448s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/environment/ament_prefix_path.sh
+[3.448s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/environment/ament_prefix_path.dsv
+[3.448s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/environment/path.sh
+[3.448s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/environment/path.dsv
+[3.449s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/local_setup.bash
+[3.449s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/local_setup.sh
+[3.449s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/local_setup.zsh
+[3.449s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/local_setup.dsv
+[3.449s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/package.dsv
+[3.449s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/ament_index/resource_index/packages/utils
+[3.450s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/export_utils__rosidl_generator_cExport.cmake
+[3.450s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/export_utils__rosidl_generator_cExport-noconfig.cmake
+[3.450s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/export_utils__rosidl_typesupport_fastrtps_cExport.cmake
+[3.450s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/export_utils__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.450s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utils__rosidl_typesupport_introspection_cExport.cmake
+[3.450s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utils__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.450s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utils__rosidl_typesupport_cExport.cmake
+[3.451s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utils__rosidl_typesupport_cExport-noconfig.cmake
+[3.451s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/export_utils__rosidl_generator_cppExport.cmake
+[3.451s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/export_utils__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.451s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/export_utils__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.451s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utils__rosidl_typesupport_introspection_cppExport.cmake
+[3.451s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utils__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.452s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utils__rosidl_typesupport_cppExport.cmake
+[3.452s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utils__rosidl_typesupport_cppExport-noconfig.cmake
+[3.452s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/export_utils__rosidl_generator_pyExport.cmake
+[3.452s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/export_utils__rosidl_generator_pyExport-noconfig.cmake
+[3.452s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utilsTargetsExport.cmake
+[3.452s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utilsTargetsExport-noconfig.cmake
+[3.452s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/rosidl_cmake-extras.cmake
+[3.453s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.453s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/ament_cmake_export_libraries-extras.cmake
+[3.453s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/ament_cmake_export_targets-extras.cmake
+[3.453s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.453s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.453s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.453s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[3.454s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utilsConfig.cmake
+[3.454s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake/utilsConfig-version.cmake
+[3.454s] -- Installing: /home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/package.xml
+[3.456s] Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/utils' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/felipe/learning-based-fruit-harvesting/build/utils

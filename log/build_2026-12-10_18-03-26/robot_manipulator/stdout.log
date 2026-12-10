@@ -1,0 +1,358 @@
+-- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rclcpp_action: 16.0.21 (/opt/ros/humble/share/rclcpp_action/cmake)
+-- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)
+-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Found utils: 0.0.0 (/home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake)
+-- Found robot_control: 0.0.0 (/home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake)
+-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Found PythonExtra: .so  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/felipe/learning-based-fruit-harvesting/build/robot_manipulator
+[  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[  5%] Built target ament_cmake_python_copy_robot_manipulator
+running egg_info
+creating robot_manipulator.egg-info
+writing robot_manipulator.egg-info/PKG-INFO
+writing dependency_links to robot_manipulator.egg-info/dependency_links.txt
+writing top-level names to robot_manipulator.egg-info/top_level.txt
+writing manifest file 'robot_manipulator.egg-info/SOURCES.txt'
+reading manifest file 'robot_manipulator.egg-info/SOURCES.txt'
+writing manifest file 'robot_manipulator.egg-info/SOURCES.txt'
+[  5%] Built target ament_cmake_python_build_robot_manipulator_egg
+[  5%] Built target robot_manipulator__rs
+[  9%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_generator_c.dir/rosidl_generator_c/robot_manipulator/msg/detail/get_servo__functions.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_generator_c.dir/rosidl_generator_c/robot_manipulator/srv/detail/set_servo__functions.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_generator_c.dir/rosidl_generator_c/robot_manipulator/action/detail/oms_command__functions.c.o[0m
+[ 11%] Built target robot_manipulator__cpp
+[ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[ 16%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 16%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 18%] [32m[1mLinking C shared library librobot_manipulator__rosidl_generator_c.so[0m
+[ 18%] Built target robot_manipulator__rosidl_generator_c
+[ 24%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[ 24%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 24%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_manipulator/srv/set_servo__type_support.cpp.o[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_manipulator/msg/get_servo__type_support.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_manipulator/action/oms_command__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_manipulator/action/detail/oms_command__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_manipulator/srv/detail/set_servo__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_manipulator/msg/detail/get_servo__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_manipulator/action/oms_command__type_support.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_manipulator/msg/get_servo__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_manipulator/srv/set_servo__type_support.cpp.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_manipulator/action/detail/dds_fastrtps/oms_command__type_support.cpp.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_manipulator/msg/detail/dds_fastrtps/get_servo__type_support.cpp.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_manipulator/srv/detail/dds_fastrtps/set_servo__type_support.cpp.o[0m
+[ 48%] [32m[1mLinking CXX shared library librobot_manipulator__rosidl_typesupport_c.so[0m
+[ 48%] Built target robot_manipulator__rosidl_typesupport_c
+[ 53%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_manipulator/action/detail/oms_command__type_support_c.cpp.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_manipulator/srv/detail/set_servo__type_support_c.cpp.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_manipulator/msg/detail/get_servo__type_support_c.cpp.o[0m
+[ 59%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_manipulator/srv/detail/set_servo__type_support.c.o[0m
+[ 59%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_manipulator/msg/detail/get_servo__type_support.c.o[0m
+[ 59%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_manipulator/action/detail/oms_command__type_support.c.o[0m
+[ 61%] [32m[1mLinking C shared library librobot_manipulator__rosidl_typesupport_introspection_c.so[0m
+[ 61%] Built target robot_manipulator__rosidl_typesupport_introspection_c
+[ 62%] [32m[1mLinking CXX shared library librobot_manipulator__rosidl_typesupport_cpp.so[0m
+[ 62%] Built target robot_manipulator__rosidl_typesupport_cpp
+[ 66%] [32mBuilding CXX object CMakeFiles/servo.dir/src/servo.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/oms.dir/src/oms.cpp.o[0m
+[ 68%] [32m[1mLinking CXX shared library librobot_manipulator__rosidl_typesupport_introspection_cpp.so[0m
+[ 70%] [32m[1mLinking CXX shared library librobot_manipulator__rosidl_typesupport_fastrtps_c.so[0m
+[ 70%] Built target robot_manipulator__rosidl_typesupport_introspection_cpp
+[ 72%] [32m[1mLinking CXX shared library librobot_manipulator__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 72%] Built target robot_manipulator__rosidl_typesupport_fastrtps_c
+[ 72%] Built target robot_manipulator__rosidl_typesupport_fastrtps_cpp
+[ 72%] Built target robot_manipulator
+[ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 74%] Built target robot_manipulator__py
+[ 79%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_generator_py.dir/rosidl_generator_py/robot_manipulator/msg/_get_servo_s.c.o[0m
+[ 79%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_generator_py.dir/rosidl_generator_py/robot_manipulator/srv/_set_servo_s.c.o[0m
+[ 79%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_generator_py.dir/rosidl_generator_py/robot_manipulator/action/_oms_command_s.c.o[0m
+[ 81%] [32m[1mLinking C shared library rosidl_generator_py/robot_manipulator/librobot_manipulator__rosidl_generator_py.so[0m
+[ 81%] Built target robot_manipulator__rosidl_generator_py
+[ 87%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_manipulator/_robot_manipulator_s.ep.rosidl_typesupport_c.c.o[0m
+[ 87%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/robot_manipulator/_robot_manipulator_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 87%] [32mBuilding C object CMakeFiles/robot_manipulator__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/robot_manipulator/_robot_manipulator_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 90%] [32m[1mLinking C shared library rosidl_generator_py/robot_manipulator/robot_manipulator_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 90%] [32m[1mLinking C shared library rosidl_generator_py/robot_manipulator/robot_manipulator_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 92%] [32m[1mLinking C shared library rosidl_generator_py/robot_manipulator/robot_manipulator_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 92%] Built target robot_manipulator__rosidl_typesupport_c__pyext
+[ 92%] Built target robot_manipulator__rosidl_typesupport_fastrtps_c__pyext
+[ 92%] Built target robot_manipulator__rosidl_typesupport_introspection_c__pyext
+[ 94%] [32m[1mLinking CXX shared library libservo.so[0m
+[ 94%] Built target servo
+[ 96%] [32m[1mLinking CXX shared library liboms.so[0m
+[ 96%] Built target oms
+[ 98%] [32mBuilding CXX object CMakeFiles/main.dir/src/main.cpp.o[0m
+[100%] [32m[1mLinking CXX executable main[0m
+[100%] Built target main
+-- Install configuration: ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/ament_index/resource_index/rosidl_interfaces/robot_manipulator
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/oms_command.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__functions.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__functions.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__struct.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__type_support.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/get_servo.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__functions.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__functions.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__struct.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__type_support.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/set_servo.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__functions.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__struct.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__type_support.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__functions.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/environment/library_path.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/environment/library_path.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_generator_c.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__struct.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__type_support.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__traits.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__builder.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/oms_command.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__traits.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__builder.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__struct.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__type_support.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/get_servo.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__struct.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__type_support.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__builder.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__traits.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/set_servo.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/dds_fastrtps
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/dds_fastrtps
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/dds_fastrtps
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__type_support.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__rosidl_typesupport_introspection_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__type_support.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__rosidl_typesupport_introspection_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__type_support.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_c.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__type_support.cpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/action/detail/oms_command__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__type_support.cpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/msg/detail/get_servo__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__type_support.cpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/robot_manipulator/srv/detail/set_servo__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/environment/pythonpath.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/environment/pythonpath.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator-0.0.0-py3.10.egg-info
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator-0.0.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator-0.0.0-py3.10.egg-info/PKG-INFO
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator-0.0.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator-0.0.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/robot_manipulator_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/__init__.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/librobot_manipulator__rosidl_generator_py.so
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/robot_manipulator_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/_robot_manipulator_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/action
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/action/__init__.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/action/_oms_command.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/action/_oms_command_s.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/robot_manipulator_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/_robot_manipulator_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/msg/__init__.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/msg/_get_servo.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/msg/_get_servo_s.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/_robot_manipulator_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/srv/__init__.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/srv/_set_servo.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/srv/_set_servo_s.c
+Listing '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/__init__.py'...
+Listing '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/action'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/action/__init__.py'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/action/_oms_command.py'...
+Listing '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/msg'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/msg/__init__.py'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/msg/_get_servo.py'...
+Listing '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/srv'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/srv/__init__.py'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/srv/_set_servo.py'...
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/robot_manipulator_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/robot_manipulator_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/robot_manipulator_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/robot_manipulator_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/robot_manipulator_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages/robot_manipulator/robot_manipulator_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_generator_py.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/librobot_manipulator__rosidl_generator_py.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/build.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/Cargo.toml
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src/srv.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src/lib.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src/action
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src/action/rmw.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src/action.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src/msg.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src/msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src/msg/rmw.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src/srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/rust/src/srv/rmw.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/action/OmsCommand.idl
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/srv/SetServo.idl
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/msg/GetServo.idl
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/action/OmsCommand.action
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/srv/SetServo.srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/srv/SetServo_Request.msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/srv/SetServo_Response.msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/msg/GetServo.msg
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/servo.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/include/robot_manipulator/oms.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/liboms.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/liboms.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/libservo.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/libservo.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/robot_manipulator/main
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib/robot_manipulator/main" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/ament_index/resource_index/package_run_dependencies/robot_manipulator
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/ament_index/resource_index/parent_prefix_path/robot_manipulator
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/environment/ament_prefix_path.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/environment/ament_prefix_path.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/environment/path.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/environment/path.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/local_setup.bash
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/local_setup.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/local_setup.zsh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/local_setup.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/package.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/ament_index/resource_index/packages/robot_manipulator
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulator__rosidl_generator_cExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulator__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulator__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulator__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulator__rosidl_generator_cppExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulator__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulator__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/robot_manipulator__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/robot_manipulator__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/robot_manipulator__rosidl_typesupport_cExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/robot_manipulator__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/robot_manipulator__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/robot_manipulator__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/robot_manipulator__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/robot_manipulator__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulator__rosidl_generator_pyExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulator__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulatorExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/export_robot_manipulatorExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/robot_manipulatorConfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/cmake/robot_manipulatorConfig-version.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/share/robot_manipulator/package.xml

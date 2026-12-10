@@ -1,0 +1,4 @@
+Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/robot_localization': /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/robot_localization -- -j16 -l16
+Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/robot_localization' returned '0': /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/robot_localization -- -j16 -l16
+Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/robot_localization': /usr/bin/cmake --install /home/felipe/learning-based-fruit-harvesting/build/robot_localization
+Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/robot_localization' returned '0': /usr/bin/cmake --install /home/felipe/learning-based-fruit-harvesting/build/robot_localization

@@ -1,0 +1,161 @@
+[0.000000] (-) TimerEvent: {}
+[0.000311] (-) JobUnselected: {'identifier': 'robot_control'}
+[0.000743] (-) JobUnselected: {'identifier': 'robot_core'}
+[0.000838] (-) JobUnselected: {'identifier': 'robot_description'}
+[0.000921] (-) JobUnselected: {'identifier': 'robot_localization'}
+[0.000936] (-) JobUnselected: {'identifier': 'robot_manipulator'}
+[0.000949] (-) JobUnselected: {'identifier': 'robot_sim'}
+[0.000961] (-) JobUnselected: {'identifier': 'utils'}
+[0.000975] (robot_joints) JobQueued: {'identifier': 'robot_joints', 'dependencies': OrderedDict([('utils', '/home/felipe/learning-based-fruit-harvesting/install/utils'), ('robot_control', '/home/felipe/learning-based-fruit-harvesting/install/robot_control'), ('robot_manipulator', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator')])}
+[0.000994] (robot_joints) JobStarted: {'identifier': 'robot_joints'}
+[0.014823] (robot_joints) JobProgress: {'identifier': 'robot_joints', 'progress': 'cmake'}
+[0.015515] (robot_joints) JobProgress: {'identifier': 'robot_joints', 'progress': 'build'}
+[0.016075] (robot_joints) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/felipe/learning-based-fruit-harvesting/build/robot_joints', '--', '-j16', '-l16'], 'cwd': '/home/felipe/learning-based-fruit-harvesting/build/robot_joints', 'env': OrderedDict([('SUDO_GID', '1000'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('MAIL', '/var/mail/root'), ('USER', 'root'), ('LC_TIME', 'pt_BR.UTF-8'), ('XILINX_PLANAHEAD', '/opt/Xilinx/14.7/ISE_DS/PlanAhead'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib:/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib:/home/felipe/learning-based-fruit-harvesting/install/utils/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/Xilinx/14.7/ISE_DS/ISE/lib/lin64:/opt/Xilinx/14.7/ISE_DS/ISE/smartmodel/lin64/installed_lin64/lib:/opt/Xilinx/14.7/ISE_DS/ISE/sysgen/lib:/opt/Xilinx/14.7/ISE_DS/EDK/lib/lin64:/opt/Xilinx/14.7/ISE_DS/common/lib/lin64'), ('HOME', '/root'), ('XILINX_EDK', '/opt/Xilinx/14.7/ISE_DS/EDK'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('COLORTERM', 'truecolor'), ('XILINX', '/opt/Xilinx/14.7/ISE_DS/ISE'), ('COLCON_PREFIX_PATH', '/home/felipe/learning-based-fruit-harvesting/install'), ('SUDO_UID', '1000'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64:/opt/Xilinx/14.7/ISE_DS/ISE/sysgen/util:/opt/Xilinx/14.7/ISE_DS/ISE/sysgen/bin:/opt/Xilinx/14.7/ISE_DS/ISE/../../../DocNav:/opt/Xilinx/14.7/ISE_DS/PlanAhead/bin:/opt/Xilinx/14.7/ISE_DS/EDK/bin/lin64:/opt/Xilinx/14.7/ISE_DS/EDK/gnu/microblaze/lin/bin:/opt/Xilinx/14.7/ISE_DS/EDK/gnu/powerpc-eabi/lin/bin:/opt/Xilinx/14.7/ISE_DS/EDK/gnu/arm/lin/bin:/opt/Xilinx/14.7/ISE_DS/EDK/gnu/microblaze/linux_toolchain/lin64_be/bin:/opt/Xilinx/14.7/ISE_DS/EDK/gnu/microblaze/linux_toolchain/lin64_le/bin:/opt/Xilinx/14.7/ISE_DS/common/bin/lin64:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.MCFXZ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SUDO_COMMAND', '/usr/bin/su'), ('XILINX_DSP', '/opt/Xilinx/14.7/ISE_DS/ISE'), ('AMENT_PREFIX_PATH', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_control:/opt/ros/humble:/home/felipe/learning-based-fruit-harvesting/install/utils:/home/felipe/learning-based-fruit-harvesting/install/robot_sim:/home/felipe/learning-based-fruit-harvesting/install/robot_description'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('SUDO_USER', 'felipe'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('PWD', '/home/felipe/learning-based-fruit-harvesting/build/robot_joints'), ('LC_ALL', 'en_US.UTF-8'), ('LMC_HOME', '/opt/Xilinx/14.7/ISE_DS/ISE/smartmodel/lin64/installed_lin64'), ('PYTHONPATH', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_control:/home/felipe/learning-based-fruit-harvesting/install/utils:/home/felipe/learning-based-fruit-harvesting/install/robot_sim:/home/felipe/learning-based-fruit-harvesting/install/robot_description:/opt/ros/humble')]), 'shell': False}
+[0.071324] (robot_joints) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/main.dir/src/main.cpp.o\x1b[0m\n'}
+[0.099772] (-) TimerEvent: {}
+[0.200484] (-) TimerEvent: {}
+[0.300785] (-) TimerEvent: {}
+[0.401096] (-) TimerEvent: {}
+[0.501384] (-) TimerEvent: {}
+[0.602098] (-) TimerEvent: {}
+[0.702404] (-) TimerEvent: {}
+[0.803065] (-) TimerEvent: {}
+[0.903377] (-) TimerEvent: {}
+[1.003678] (-) TimerEvent: {}
+[1.103965] (-) TimerEvent: {}
+[1.204264] (-) TimerEvent: {}
+[1.304594] (-) TimerEvent: {}
+[1.404914] (-) TimerEvent: {}
+[1.505259] (-) TimerEvent: {}
+[1.605995] (-) TimerEvent: {}
+[1.706306] (-) TimerEvent: {}
+[1.807265] (-) TimerEvent: {}
+[1.907836] (-) TimerEvent: {}
+[2.008633] (-) TimerEvent: {}
+[2.108962] (-) TimerEvent: {}
+[2.209315] (-) TimerEvent: {}
+[2.310182] (-) TimerEvent: {}
+[2.410517] (-) TimerEvent: {}
+[2.511256] (-) TimerEvent: {}
+[2.611576] (-) TimerEvent: {}
+[2.711879] (-) TimerEvent: {}
+[2.812193] (-) TimerEvent: {}
+[2.912502] (-) TimerEvent: {}
+[3.013199] (-) TimerEvent: {}
+[3.113522] (-) TimerEvent: {}
+[3.213842] (-) TimerEvent: {}
+[3.314648] (-) TimerEvent: {}
+[3.414963] (-) TimerEvent: {}
+[3.515276] (-) TimerEvent: {}
+[3.615590] (-) TimerEvent: {}
+[3.715903] (-) TimerEvent: {}
+[3.816246] (-) TimerEvent: {}
+[3.917179] (-) TimerEvent: {}
+[4.017495] (-) TimerEvent: {}
+[4.117817] (-) TimerEvent: {}
+[4.218128] (-) TimerEvent: {}
+[4.318441] (-) TimerEvent: {}
+[4.419113] (-) TimerEvent: {}
+[4.519872] (-) TimerEvent: {}
+[4.620211] (-) TimerEvent: {}
+[4.720526] (-) TimerEvent: {}
+[4.821298] (-) TimerEvent: {}
+[4.922142] (-) TimerEvent: {}
+[5.022446] (-) TimerEvent: {}
+[5.122754] (-) TimerEvent: {}
+[5.223587] (-) TimerEvent: {}
+[5.324358] (-) TimerEvent: {}
+[5.424689] (-) TimerEvent: {}
+[5.525438] (-) TimerEvent: {}
+[5.625964] (-) TimerEvent: {}
+[5.726289] (-) TimerEvent: {}
+[5.826591] (-) TimerEvent: {}
+[5.927355] (-) TimerEvent: {}
+[6.027690] (-) TimerEvent: {}
+[6.128034] (-) TimerEvent: {}
+[6.228391] (-) TimerEvent: {}
+[6.328724] (-) TimerEvent: {}
+[6.429440] (-) TimerEvent: {}
+[6.529767] (-) TimerEvent: {}
+[6.630094] (-) TimerEvent: {}
+[6.730386] (-) TimerEvent: {}
+[6.830659] (-) TimerEvent: {}
+[6.930948] (-) TimerEvent: {}
+[7.031270] (-) TimerEvent: {}
+[7.131559] (-) TimerEvent: {}
+[7.231863] (-) TimerEvent: {}
+[7.332491] (-) TimerEvent: {}
+[7.432775] (-) TimerEvent: {}
+[7.533088] (-) TimerEvent: {}
+[7.633365] (-) TimerEvent: {}
+[7.734250] (-) TimerEvent: {}
+[7.834538] (-) TimerEvent: {}
+[7.935269] (-) TimerEvent: {}
+[8.035823] (-) TimerEvent: {}
+[8.136111] (-) TimerEvent: {}
+[8.236840] (-) TimerEvent: {}
+[8.337538] (-) TimerEvent: {}
+[8.437822] (-) TimerEvent: {}
+[8.538107] (-) TimerEvent: {}
+[8.638374] (-) TimerEvent: {}
+[8.739342] (-) TimerEvent: {}
+[8.840297] (-) TimerEvent: {}
+[8.940580] (-) TimerEvent: {}
+[9.041294] (-) TimerEvent: {}
+[9.141996] (-) TimerEvent: {}
+[9.242296] (-) TimerEvent: {}
+[9.343232] (-) TimerEvent: {}
+[9.443966] (-) TimerEvent: {}
+[9.544693] (-) TimerEvent: {}
+[9.644986] (-) TimerEvent: {}
+[9.745950] (-) TimerEvent: {}
+[9.846769] (-) TimerEvent: {}
+[9.947291] (-) TimerEvent: {}
+[10.048079] (-) TimerEvent: {}
+[10.148360] (-) TimerEvent: {}
+[10.248648] (-) TimerEvent: {}
+[10.349360] (-) TimerEvent: {}
+[10.450248] (-) TimerEvent: {}
+[10.550560] (-) TimerEvent: {}
+[10.651293] (-) TimerEvent: {}
+[10.752059] (-) TimerEvent: {}
+[10.852988] (-) TimerEvent: {}
+[10.953353] (-) TimerEvent: {}
+[10.981059] (robot_joints) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable main\x1b[0m\n'}
+[11.053918] (-) TimerEvent: {}
+[11.154501] (-) TimerEvent: {}
+[11.254891] (-) TimerEvent: {}
+[11.355400] (-) TimerEvent: {}
+[11.455696] (-) TimerEvent: {}
+[11.556010] (-) TimerEvent: {}
+[11.639388] (robot_joints) StdoutLine: {'line': b'[100%] Built target main\n'}
+[11.653150] (robot_joints) CommandEnded: {'returncode': 0}
+[11.653714] (robot_joints) JobProgress: {'identifier': 'robot_joints', 'progress': 'install'}
+[11.656058] (-) TimerEvent: {}
+[11.662450] (robot_joints) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/felipe/learning-based-fruit-harvesting/build/robot_joints'], 'cwd': '/home/felipe/learning-based-fruit-harvesting/build/robot_joints', 'env': OrderedDict([('SUDO_GID', '1000'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('MAIL', '/var/mail/root'), ('USER', 'root'), ('LC_TIME', 'pt_BR.UTF-8'), ('XILINX_PLANAHEAD', '/opt/Xilinx/14.7/ISE_DS/PlanAhead'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib:/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib:/home/felipe/learning-based-fruit-harvesting/install/utils/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/Xilinx/14.7/ISE_DS/ISE/lib/lin64:/opt/Xilinx/14.7/ISE_DS/ISE/smartmodel/lin64/installed_lin64/lib:/opt/Xilinx/14.7/ISE_DS/ISE/sysgen/lib:/opt/Xilinx/14.7/ISE_DS/EDK/lib/lin64:/opt/Xilinx/14.7/ISE_DS/common/lib/lin64'), ('HOME', '/root'), ('XILINX_EDK', '/opt/Xilinx/14.7/ISE_DS/EDK'), ('ROS_PYTHON_VERSION', '3'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('COLORTERM', 'truecolor'), ('XILINX', '/opt/Xilinx/14.7/ISE_DS/ISE'), ('COLCON_PREFIX_PATH', '/home/felipe/learning-based-fruit-harvesting/install'), ('SUDO_UID', '1000'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64:/opt/Xilinx/14.7/ISE_DS/ISE/sysgen/util:/opt/Xilinx/14.7/ISE_DS/ISE/sysgen/bin:/opt/Xilinx/14.7/ISE_DS/ISE/../../../DocNav:/opt/Xilinx/14.7/ISE_DS/PlanAhead/bin:/opt/Xilinx/14.7/ISE_DS/EDK/bin/lin64:/opt/Xilinx/14.7/ISE_DS/EDK/gnu/microblaze/lin/bin:/opt/Xilinx/14.7/ISE_DS/EDK/gnu/powerpc-eabi/lin/bin:/opt/Xilinx/14.7/ISE_DS/EDK/gnu/arm/lin/bin:/opt/Xilinx/14.7/ISE_DS/EDK/gnu/microblaze/linux_toolchain/lin64_be/bin:/opt/Xilinx/14.7/ISE_DS/EDK/gnu/microblaze/linux_toolchain/lin64_le/bin:/opt/Xilinx/14.7/ISE_DS/common/bin/lin64:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.MCFXZ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SUDO_COMMAND', '/usr/bin/su'), ('XILINX_DSP', '/opt/Xilinx/14.7/ISE_DS/ISE'), ('AMENT_PREFIX_PATH', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_control:/opt/ros/humble:/home/felipe/learning-based-fruit-harvesting/install/utils:/home/felipe/learning-based-fruit-harvesting/install/robot_sim:/home/felipe/learning-based-fruit-harvesting/install/robot_description'), ('SHELL', '/bin/bash'), ('LC_NAME', 'pt_BR.UTF-8'), ('SUDO_USER', 'felipe'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('PWD', '/home/felipe/learning-based-fruit-harvesting/build/robot_joints'), ('LC_ALL', 'en_US.UTF-8'), ('LMC_HOME', '/opt/Xilinx/14.7/ISE_DS/ISE/smartmodel/lin64/installed_lin64'), ('PYTHONPATH', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_control:/home/felipe/learning-based-fruit-harvesting/install/utils:/home/felipe/learning-based-fruit-harvesting/install/robot_sim:/home/felipe/learning-based-fruit-harvesting/install/robot_description:/opt/ros/humble')]), 'shell': False}
+[11.670971] (robot_joints) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[11.671277] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/include\n'}
+[11.671382] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/include/robot_joints\n'}
+[11.671467] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/include/robot_joints/joint.hpp\n'}
+[11.671570] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/lib/robot_joints/main\n'}
+[11.679846] (robot_joints) StdoutLine: {'line': b'-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_joints/lib/robot_joints/main" to ""\n'}
+[11.680057] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/ament_index/resource_index/package_run_dependencies/robot_joints\n'}
+[11.680365] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/ament_index/resource_index/parent_prefix_path/robot_joints\n'}
+[11.680626] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/environment/ament_prefix_path.sh\n'}
+[11.680797] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/environment/ament_prefix_path.dsv\n'}
+[11.680969] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/environment/path.sh\n'}
+[11.681124] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/environment/path.dsv\n'}
+[11.681267] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/local_setup.bash\n'}
+[11.681406] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/local_setup.sh\n'}
+[11.681552] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/local_setup.zsh\n'}
+[11.681690] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/local_setup.dsv\n'}
+[11.681825] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/package.dsv\n'}
+[11.682003] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/ament_index/resource_index/packages/robot_joints\n'}
+[11.682220] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[11.682360] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[11.682495] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/cmake/robot_jointsConfig.cmake\n'}
+[11.682614] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/cmake/robot_jointsConfig-version.cmake\n'}
+[11.682752] (robot_joints) StdoutLine: {'line': b'-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/package.xml\n'}
+[11.684588] (robot_joints) CommandEnded: {'returncode': 0}
+[11.697509] (robot_joints) JobEnded: {'identifier': 'robot_joints', 'rc': 0}
+[11.697992] (-) EventReactorShutdown: {}

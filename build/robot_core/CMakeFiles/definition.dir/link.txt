@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdefinition.a CMakeFiles/definition.dir/src/utils/definitions.cpp.o
+/usr/bin/ranlib libdefinition.a

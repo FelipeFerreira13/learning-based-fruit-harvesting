@@ -1,0 +1,10 @@
+{
+  "package_name": "robot_localization",
+  "non_idl_tuples": [
+    "/home/felipe/learning-based-fruit-harvesting/src/robot_localization:srv/GetData.srv",
+    "/home/felipe/learning-based-fruit-harvesting/src/robot_localization:srv/GetAngle.srv",
+    "/home/felipe/learning-based-fruit-harvesting/src/robot_localization:srv/GetButton.srv",
+    "/home/felipe/learning-based-fruit-harvesting/src/robot_localization:srv/SensorDriver.srv",
+    "/home/felipe/learning-based-fruit-harvesting/src/robot_localization:action/SensorCommand.action"
+  ]
+}

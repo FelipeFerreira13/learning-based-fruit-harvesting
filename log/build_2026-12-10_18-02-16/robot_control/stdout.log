@@ -1,0 +1,344 @@
+[35m[1mConsolidate compiler generated dependencies of target position_controller[0m
+[35m[1mConsolidate compiler generated dependencies of target three_wheels_kinematics[0m
+[35m[1mConsolidate compiler generated dependencies of target differential_kinematics[0m
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_generator_c[0m
+[  1%] Built target robot_control__rs
+[  2%] Built target robot_control__cpp
+[  3%] [32mBuilding CXX object CMakeFiles/odometry.dir/src/odometry/odometry.cpp.o[0m
+[  7%] Built target three_wheels_kinematics
+[  8%] Built target position_controller
+[ 11%] Built target differential_kinematics
+[ 20%] Built target robot_control__rosidl_generator_c
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_typesupport_fastrtps_cpp[0m
+[ 20%] Built target ament_cmake_python_copy_robot_control
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_typesupport_cpp[0m
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_typesupport_introspection_cpp[0m
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_typesupport_introspection_c[0m
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_typesupport_c[0m
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_typesupport_fastrtps_c[0m
+[ 28%] Built target robot_control__rosidl_typesupport_fastrtps_cpp
+[ 38%] Built target robot_control__rosidl_typesupport_c
+[ 52%] Built target robot_control__rosidl_typesupport_cpp
+[ 62%] Built target robot_control__rosidl_typesupport_introspection_c
+[ 63%] Built target robot_control__rosidl_typesupport_introspection_cpp
+[ 72%] Built target robot_control__rosidl_typesupport_fastrtps_c
+[ 73%] [32mBuilding CXX object CMakeFiles/to_pose_server.dir/src/controller/to_pose_server.cpp.o[0m
+[ 73%] Built target robot_control
+[ 75%] Built target robot_control__py
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_generator_py[0m
+[ 82%] Built target robot_control__rosidl_generator_py
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_typesupport_c__pyext[0m
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_typesupport_fastrtps_c__pyext[0m
+[35m[1mConsolidate compiler generated dependencies of target robot_control__rosidl_typesupport_introspection_c__pyext[0m
+[ 86%] Built target robot_control__rosidl_typesupport_introspection_c__pyext
+[ 87%] Built target robot_control__rosidl_typesupport_fastrtps_c__pyext
+[ 90%] Built target robot_control__rosidl_typesupport_c__pyext
+running egg_info
+writing robot_control.egg-info/PKG-INFO
+writing dependency_links to robot_control.egg-info/dependency_links.txt
+writing top-level names to robot_control.egg-info/top_level.txt
+reading manifest file 'robot_control.egg-info/SOURCES.txt'
+writing manifest file 'robot_control.egg-info/SOURCES.txt'
+[ 90%] Built target ament_cmake_python_build_robot_control_egg
+[ 91%] [32m[1mLinking CXX shared library libto_pose_server.so[0m
+[ 91%] Built target to_pose_server
+[ 92%] [32m[1mLinking CXX shared library libodometry.so[0m
+[ 92%] Built target odometry
+[ 95%] [32mBuilding CXX object CMakeFiles/to_pose.dir/src/to_pose.cpp.o[0m
+[ 95%] [32mBuilding CXX object CMakeFiles/controller.dir/src/controller/controller.cpp.o[0m
+[ 96%] [32m[1mLinking CXX executable to_pose[0m
+[ 96%] Built target to_pose
+[ 97%] [32m[1mLinking CXX shared library libcontroller.so[0m
+[ 97%] Built target controller
+[ 98%] [32mBuilding CXX object CMakeFiles/main.dir/src/main.cpp.o[0m
+[100%] [32m[1mLinking CXX executable main[0m
+[100%] Built target main
+-- Install configuration: ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/ament_index/resource_index/rosidl_interfaces/robot_control
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/to_pose.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__struct.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__functions.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__type_support.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__functions.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/pid.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/get_encoder.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/cancel_to_pose.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__functions.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__functions.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__functions.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__struct.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__functions.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__type_support.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__type_support.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__struct.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__functions.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__struct.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__type_support.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__type_support.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__functions.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__functions.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__struct.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__functions.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/set_speed.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/environment/library_path.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/environment/library_path.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_generator_c.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__type_support.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__struct.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__builder.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__traits.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/to_pose.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/pid.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/get_encoder.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/set_speed.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/cancel_to_pose.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__traits.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__builder.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__struct.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__type_support.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__traits.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__struct.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__struct.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__builder.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__type_support.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__builder.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__traits.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__builder.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__struct.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__traits.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__type_support.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__type_support.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/dds_fastrtps
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/dds_fastrtps
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__rosidl_typesupport_introspection_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__type_support.c
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__type_support.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__type_support.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__type_support.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__rosidl_typesupport_introspection_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__rosidl_typesupport_introspection_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__rosidl_typesupport_introspection_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__type_support.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__rosidl_typesupport_introspection_c.h
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_c.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/action/detail/to_pose__type_support.cpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__type_support.cpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__type_support.cpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/cancel_to_pose__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/set_speed__type_support.cpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/get_encoder__type_support.cpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/robot_control/srv/detail/pid__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/environment/pythonpath.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/environment/pythonpath.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control-0.0.0-py3.10.egg-info
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control-0.0.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control-0.0.0-py3.10.egg-info/PKG-INFO
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control-0.0.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control-0.0.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/_robot_control_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/librobot_control__rosidl_generator_py.so
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/__init__.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/robot_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/robot_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/action
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/action/_to_pose_s.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/action/__init__.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/action/_to_pose.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/_robot_control_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/robot_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/_robot_control_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_set_speed.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/__init__.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_get_encoder_s.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_cancel_to_pose_s.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_pid_s.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_pid.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_get_encoder.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_set_speed_s.c
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_cancel_to_pose.py
+Listing '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/__init__.py'...
+Listing '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/action'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/action/__init__.py'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/action/_to_pose.py'...
+Listing '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/__init__.py'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_cancel_to_pose.py'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_get_encoder.py'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_pid.py'...
+Compiling '/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/srv/_set_speed.py'...
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/robot_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/robot_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/robot_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/robot_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/robot_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages/robot_control/robot_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_generator_py.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/librobot_control__rosidl_generator_py.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust/build.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust/Cargo.toml
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust/src
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust/src/srv.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust/src/lib.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust/src/action
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust/src/action/rmw.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust/src/action.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust/src/srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/rust/src/srv/rmw.rs
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/CancelToPose.idl
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/action/ToPose.idl
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/SetSpeed.idl
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/GetEncoder.idl
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/Pid.idl
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/CancelToPose.srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/CancelToPose_Request.msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/CancelToPose_Response.msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/action/ToPose.action
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/SetSpeed.srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/SetSpeed_Request.msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/SetSpeed_Response.msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/GetEncoder.srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/GetEncoder_Request.msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/GetEncoder_Response.msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/Pid.srv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/Pid_Request.msg
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/srv/Pid_Response.msg
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/odometry
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/odometry/odometry.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/controller
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/controller/to_pose_server.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/controller/position_controller.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/controller/controller.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/kinematics
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/kinematics/three_wheels_kinematics.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/include/robot_control/kinematics/differential_kinematics.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libodometry.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libodometry.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libcontroller.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libcontroller.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libposition_controller.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libposition_controller.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libthree_wheels_kinematics.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libthree_wheels_kinematics.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libdifferential_kinematics.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libdifferential_kinematics.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libto_pose_server.so
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/libto_pose_server.so" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/robot_control/main
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/robot_control/main" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/robot_control/to_pose
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib/robot_control/to_pose" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/launch
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/launch/to_pose.launch.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/ament_index/resource_index/package_run_dependencies/robot_control
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/ament_index/resource_index/parent_prefix_path/robot_control
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/environment/ament_prefix_path.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/environment/ament_prefix_path.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/environment/path.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/environment/path.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/local_setup.bash
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/local_setup.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/local_setup.zsh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/local_setup.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/package.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/ament_index/resource_index/packages/robot_control
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_control__rosidl_generator_cExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_control__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_control__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_control__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_control__rosidl_generator_cppExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_control__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_control__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/robot_control__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/robot_control__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/robot_control__rosidl_typesupport_cExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/robot_control__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/robot_control__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/robot_control__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/robot_control__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/robot_control__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_control__rosidl_generator_pyExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_control__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_controlExport.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/export_robot_controlExport-noconfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/robot_controlConfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/cmake/robot_controlConfig-version.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_control/share/robot_control/package.xml

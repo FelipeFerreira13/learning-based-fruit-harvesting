@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from utils/srv/Int32.srv
+// generated code does not contain a copyright notice
+
+
+module utils {
+  module srv {
+    struct Int32_Request {
+      int32 data;
+    };
+    struct Int32_Response {
+      boolean status;
+    };
+  };
+};

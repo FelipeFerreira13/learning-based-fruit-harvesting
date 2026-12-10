@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from robot_control/srv/GetEncoder.srv
+// generated code does not contain a copyright notice
+
+
+module robot_control {
+  module srv {
+    struct GetEncoder_Request {
+      int32 motor;
+    };
+    struct GetEncoder_Response {
+      int32 encoder;
+    };
+  };
+};

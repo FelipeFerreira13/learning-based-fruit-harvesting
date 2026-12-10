@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from utils/srv/Pose.srv
+// generated code does not contain a copyright notice
+
+
+module utils {
+  module srv {
+    struct Pose_Request {
+      float x;
+
+      float y;
+
+      float theta;
+    };
+    struct Pose_Response {
+      boolean status;
+    };
+  };
+};

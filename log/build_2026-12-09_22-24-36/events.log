@@ -1,0 +1,126 @@
+[0.000000] (-) TimerEvent: {}
+[0.000131] (robot_description) JobQueued: {'identifier': 'robot_description', 'dependencies': OrderedDict()}
+[0.000151] (robot_sim) JobQueued: {'identifier': 'robot_sim', 'dependencies': OrderedDict()}
+[0.000163] (utils) JobQueued: {'identifier': 'utils', 'dependencies': OrderedDict()}
+[0.000174] (robot_control) JobQueued: {'identifier': 'robot_control', 'dependencies': OrderedDict([('utils', '/home/felipe/learning-based-fruit-harvesting/install/utils')])}
+[0.000185] (robot_localization) JobQueued: {'identifier': 'robot_localization', 'dependencies': OrderedDict([('utils', '/home/felipe/learning-based-fruit-harvesting/install/utils')])}
+[0.000197] (robot_manipulator) JobQueued: {'identifier': 'robot_manipulator', 'dependencies': OrderedDict([('utils', '/home/felipe/learning-based-fruit-harvesting/install/utils'), ('robot_control', '/home/felipe/learning-based-fruit-harvesting/install/robot_control')])}
+[0.000208] (robot_core) JobQueued: {'identifier': 'robot_core', 'dependencies': OrderedDict([('utils', '/home/felipe/learning-based-fruit-harvesting/install/utils'), ('robot_control', '/home/felipe/learning-based-fruit-harvesting/install/robot_control'), ('robot_localization', '/home/felipe/learning-based-fruit-harvesting/install/robot_localization'), ('robot_manipulator', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator')])}
+[0.000220] (robot_joints) JobQueued: {'identifier': 'robot_joints', 'dependencies': OrderedDict([('utils', '/home/felipe/learning-based-fruit-harvesting/install/utils'), ('robot_control', '/home/felipe/learning-based-fruit-harvesting/install/robot_control'), ('robot_manipulator', '/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator')])}
+[0.000267] (utils) JobStarted: {'identifier': 'utils'}
+[0.017319] (robot_description) JobStarted: {'identifier': 'robot_description'}
+[0.018621] (robot_sim) JobStarted: {'identifier': 'robot_sim'}
+[0.020333] (utils) JobProgress: {'identifier': 'utils', 'progress': 'cmake'}
+[0.020736] (utils) Command: {'cmd': ['/usr/bin/cmake', '/home/felipe/learning-based-fruit-harvesting/src/utils', '-DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/utils'], 'cwd': '/home/felipe/learning-based-fruit-harvesting/build/utils', 'env': OrderedDict([('SUDO_GID', '1000'), ('MAIL', '/var/mail/root'), ('LC_TIME', 'pt_BR.UTF-8'), ('USER', 'root'), ('HOME', '/root'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('COLORTERM', 'truecolor'), ('SUDO_UID', '1000'), ('LOGNAME', 'root'), ('TERM', 'xterm-256color'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.J2RSZ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SUDO_COMMAND', '/usr/bin/colcon build'), ('LC_NAME', 'pt_BR.UTF-8'), ('SHELL', '/bin/bash'), ('SUDO_USER', 'felipe'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('LC_ALL', 'en_US.UTF-8'), ('PWD', '/home/felipe/learning-based-fruit-harvesting/build/utils'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1')]), 'shell': False}
+[0.023437] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'cmake'}
+[0.023968] (robot_description) Command: {'cmd': ['/usr/bin/cmake', '/home/felipe/learning-based-fruit-harvesting/src/robot_description', '-DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/robot_description'], 'cwd': '/home/felipe/learning-based-fruit-harvesting/build/robot_description', 'env': OrderedDict([('SUDO_GID', '1000'), ('MAIL', '/var/mail/root'), ('LC_TIME', 'pt_BR.UTF-8'), ('USER', 'root'), ('HOME', '/root'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('COLORTERM', 'truecolor'), ('SUDO_UID', '1000'), ('LOGNAME', 'root'), ('TERM', 'xterm-256color'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.J2RSZ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SUDO_COMMAND', '/usr/bin/colcon build'), ('LC_NAME', 'pt_BR.UTF-8'), ('SHELL', '/bin/bash'), ('SUDO_USER', 'felipe'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('LC_ALL', 'en_US.UTF-8'), ('PWD', '/home/felipe/learning-based-fruit-harvesting/build/robot_description'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1')]), 'shell': False}
+[0.026063] (robot_sim) JobProgress: {'identifier': 'robot_sim', 'progress': 'cmake'}
+[0.026576] (robot_sim) Command: {'cmd': ['/usr/bin/cmake', '/home/felipe/learning-based-fruit-harvesting/src/robot_sim', '-DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/robot_sim'], 'cwd': '/home/felipe/learning-based-fruit-harvesting/build/robot_sim', 'env': OrderedDict([('SUDO_GID', '1000'), ('MAIL', '/var/mail/root'), ('LC_TIME', 'pt_BR.UTF-8'), ('USER', 'root'), ('HOME', '/root'), ('LC_MONETARY', 'pt_BR.UTF-8'), ('LC_CTYPE', 'pt_BR.UTF-8'), ('COLORTERM', 'truecolor'), ('SUDO_UID', '1000'), ('LOGNAME', 'root'), ('TERM', 'xterm-256color'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin'), ('LC_ADDRESS', 'pt_BR.UTF-8'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'pt_BR.UTF-8'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.J2RSZ3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SUDO_COMMAND', '/usr/bin/colcon build'), ('LC_NAME', 'pt_BR.UTF-8'), ('SHELL', '/bin/bash'), ('SUDO_USER', 'felipe'), ('LC_MEASUREMENT', 'pt_BR.UTF-8'), ('LC_IDENTIFICATION', 'pt_BR.UTF-8'), ('LC_ALL', 'en_US.UTF-8'), ('PWD', '/home/felipe/learning-based-fruit-harvesting/build/robot_sim'), ('LC_NUMERIC', 'pt_BR.UTF-8'), ('LC_PAPER', 'pt_BR.UTF-8'), ('COLCON', '1')]), 'shell': False}
+[0.099479] (-) TimerEvent: {}
+[0.114997] (utils) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.115480] (robot_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.115613] (robot_sim) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.174857] (robot_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.175065] (utils) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.175124] (robot_sim) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.184818] (robot_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.184946] (robot_sim) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.185016] (utils) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199578] (-) TimerEvent: {}
+[0.245066] (utils) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.245397] (robot_sim) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.245479] (robot_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.250455] (robot_sim) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.250585] (utils) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.250864] (robot_sim) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.250947] (utils) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.251545] (utils) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.251692] (robot_sim) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.251819] (robot_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.252123] (robot_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.252481] (robot_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.254565] (utils) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.254649] (robot_sim) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.254778] (robot_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.299679] (-) TimerEvent: {}
+[0.320314] (utils) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.320517] (robot_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.320612] (robot_sim) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.325675] (utils) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.325821] (robot_sim) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.325912] (utils) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.325989] (robot_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.326071] (robot_sim) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.326155] (robot_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.326239] (utils) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.326406] (robot_sim) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.326497] (robot_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.339051] (robot_description) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:9 (find_package):\n'}
+[0.339348] (robot_description) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[0.339410] (robot_description) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[0.339459] (robot_description) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[0.339507] (robot_description) StderrLine: {'line': b'\n'}
+[0.339552] (robot_description) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[0.339597] (robot_description) StderrLine: {'line': b'  any of the following names:\n'}
+[0.339643] (robot_description) StderrLine: {'line': b'\n'}
+[0.339687] (robot_description) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[0.339731] (robot_description) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[0.339775] (robot_description) StderrLine: {'line': b'\n'}
+[0.339818] (robot_description) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[0.339861] (robot_description) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[0.339904] (robot_description) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[0.339947] (robot_description) StderrLine: {'line': b'  has been installed.\n'}
+[0.339990] (robot_description) StderrLine: {'line': b'\n'}
+[0.340033] (robot_description) StderrLine: {'line': b'\x1b[0m\n'}
+[0.340075] (robot_sim) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.340131] (robot_sim) StdoutLine: {'line': b'See also "/home/felipe/learning-based-fruit-harvesting/build/robot_sim/CMakeFiles/CMakeOutput.log".\n'}
+[0.340178] (robot_sim) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:9 (find_package):\n'}
+[0.340248] (robot_sim) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[0.340305] (robot_sim) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[0.340349] (robot_sim) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[0.340399] (robot_sim) StderrLine: {'line': b'\n'}
+[0.340442] (robot_sim) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[0.340486] (robot_sim) StderrLine: {'line': b'  any of the following names:\n'}
+[0.340528] (robot_sim) StderrLine: {'line': b'\n'}
+[0.340570] (robot_sim) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[0.340612] (robot_sim) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[0.340647] (robot_sim) StderrLine: {'line': b'\n'}
+[0.340685] (robot_sim) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[0.340723] (robot_sim) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[0.340760] (robot_sim) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[0.340795] (robot_sim) StderrLine: {'line': b'  has been installed.\n'}
+[0.340830] (robot_sim) StderrLine: {'line': b'\n'}
+[0.340865] (robot_sim) StderrLine: {'line': b'\x1b[0m\n'}
+[0.340901] (utils) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:4 (find_package):\n'}
+[0.340955] (utils) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[0.340994] (utils) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[0.341032] (utils) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[0.341068] (utils) StderrLine: {'line': b'\n'}
+[0.341104] (utils) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[0.341139] (utils) StderrLine: {'line': b'  any of the following names:\n'}
+[0.341173] (utils) StderrLine: {'line': b'\n'}
+[0.341208] (utils) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[0.341259] (utils) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[0.341300] (utils) StderrLine: {'line': b'\n'}
+[0.341336] (utils) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[0.341374] (utils) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[0.341410] (utils) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[0.341445] (utils) StderrLine: {'line': b'  has been installed.\n'}
+[0.341480] (utils) StderrLine: {'line': b'\n'}
+[0.341513] (utils) StderrLine: {'line': b'\x1b[0m\n'}
+[0.341547] (utils) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.341585] (utils) StdoutLine: {'line': b'See also "/home/felipe/learning-based-fruit-harvesting/build/utils/CMakeFiles/CMakeOutput.log".\n'}
+[0.341622] (robot_description) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.341662] (robot_description) StdoutLine: {'line': b'See also "/home/felipe/learning-based-fruit-harvesting/build/robot_description/CMakeFiles/CMakeOutput.log".\n'}
+[0.342437] (robot_description) CommandEnded: {'returncode': 1}
+[0.343646] (utils) CommandEnded: {'returncode': 1}
+[0.344556] (robot_sim) CommandEnded: {'returncode': 1}
+[0.364100] (utils) JobEnded: {'identifier': 'utils', 'rc': 1}
+[0.364653] (robot_description) JobEnded: {'identifier': 'robot_description', 'rc': 'SIGINT'}
+[0.364858] (robot_sim) JobEnded: {'identifier': 'robot_sim', 'rc': 'SIGINT'}
+[0.374921] (robot_control) JobSkipped: {'identifier': 'robot_control'}
+[0.374987] (robot_localization) JobSkipped: {'identifier': 'robot_localization'}
+[0.375006] (robot_manipulator) JobSkipped: {'identifier': 'robot_manipulator'}
+[0.375021] (robot_core) JobSkipped: {'identifier': 'robot_core'}
+[0.375035] (robot_joints) JobSkipped: {'identifier': 'robot_joints'}
+[0.375050] (-) EventReactorShutdown: {}

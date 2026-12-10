@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_manipulator/action/detail/dds_fastrtps/oms_command__type_support.cpp.o"
+  "CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_manipulator/action/detail/dds_fastrtps/oms_command__type_support.cpp.o.d"
+  "CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_manipulator/msg/detail/dds_fastrtps/get_servo__type_support.cpp.o"
+  "CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_manipulator/msg/detail/dds_fastrtps/get_servo__type_support.cpp.o.d"
+  "CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_manipulator/srv/detail/dds_fastrtps/set_servo__type_support.cpp.o"
+  "CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_manipulator/srv/detail/dds_fastrtps/set_servo__type_support.cpp.o.d"
+  "librobot_manipulator__rosidl_typesupport_fastrtps_cpp.pdb"
+  "librobot_manipulator__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/robot_manipulator/action/detail/dds_fastrtps/oms_command__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/robot_manipulator/action/detail/oms_command__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/robot_manipulator/msg/detail/dds_fastrtps/get_servo__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/robot_manipulator/msg/detail/get_servo__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/robot_manipulator/srv/detail/dds_fastrtps/set_servo__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/robot_manipulator/srv/detail/set_servo__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/robot_manipulator__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

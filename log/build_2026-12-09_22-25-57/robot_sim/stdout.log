@@ -1,0 +1,34 @@
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/felipe/learning-based-fruit-harvesting/build/robot_sim
+-- Install configuration: ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/launch
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/launch/sim.launch.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/launch/moveit_control.launch.py
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/world
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/world/wall.xacro
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/world/simple_world.world
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/world/world.world
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/world/world.world.xacro
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/ament_index/resource_index/package_run_dependencies/robot_sim
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/ament_index/resource_index/parent_prefix_path/robot_sim
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/environment/ament_prefix_path.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/environment/ament_prefix_path.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/environment/path.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/environment/path.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/local_setup.bash
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/local_setup.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/local_setup.zsh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/local_setup.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/package.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/ament_index/resource_index/packages/robot_sim
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/cmake/robot_simConfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/cmake/robot_simConfig-version.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_sim/share/robot_sim/package.xml

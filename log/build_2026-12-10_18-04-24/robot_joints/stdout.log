@@ -1,0 +1,26 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/main.dir/src/main.cpp.o[0m
+[100%] [32m[1mLinking CXX executable main[0m
+[100%] Built target main
+-- Install configuration: ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/include
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/include/robot_joints
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/include/robot_joints/joint.hpp
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/lib/robot_joints/main
+-- Set runtime path of "/home/felipe/learning-based-fruit-harvesting/install/robot_joints/lib/robot_joints/main" to ""
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/ament_index/resource_index/package_run_dependencies/robot_joints
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/ament_index/resource_index/parent_prefix_path/robot_joints
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/environment/ament_prefix_path.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/environment/ament_prefix_path.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/environment/path.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/environment/path.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/local_setup.bash
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/local_setup.sh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/local_setup.zsh
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/local_setup.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/package.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/ament_index/resource_index/packages/robot_joints
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/cmake/robot_jointsConfig.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/cmake/robot_jointsConfig-version.cmake
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_joints/share/robot_joints/package.xml

@@ -1,0 +1,10 @@
+/home/felipe/learning-based-fruit-harvesting/build/robot_joints/CMakeFiles/uninstall.dir
+/home/felipe/learning-based-fruit-harvesting/build/robot_joints/CMakeFiles/robot_joints_uninstall.dir
+/home/felipe/learning-based-fruit-harvesting/build/robot_joints/CMakeFiles/main.dir
+/home/felipe/learning-based-fruit-harvesting/build/robot_joints/CMakeFiles/test.dir
+/home/felipe/learning-based-fruit-harvesting/build/robot_joints/CMakeFiles/edit_cache.dir
+/home/felipe/learning-based-fruit-harvesting/build/robot_joints/CMakeFiles/rebuild_cache.dir
+/home/felipe/learning-based-fruit-harvesting/build/robot_joints/CMakeFiles/list_install_components.dir
+/home/felipe/learning-based-fruit-harvesting/build/robot_joints/CMakeFiles/install.dir
+/home/felipe/learning-based-fruit-harvesting/build/robot_joints/CMakeFiles/install/local.dir
+/home/felipe/learning-based-fruit-harvesting/build/robot_joints/CMakeFiles/install/strip.dir

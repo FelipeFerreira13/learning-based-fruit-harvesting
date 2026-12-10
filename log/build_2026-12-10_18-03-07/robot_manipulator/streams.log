@@ -1,0 +1,21 @@
+[0.010s] Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/robot_manipulator': AMENT_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_control:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_control:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/felipe/learning-based-fruit-harvesting/src/robot_manipulator -DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator
+[0.032s] [31mCMake Error at CMakeLists.txt:8 (find_package):
+[0.032s]   By not providing "Findrclcpp.cmake" in CMAKE_MODULE_PATH this project has
+[0.032s]   asked CMake to find a package configuration file provided by "rclcpp", but
+[0.033s]   CMake did not find one.
+[0.033s] 
+[0.033s]   Could not find a package configuration file provided by "rclcpp" with any
+[0.033s]   of the following names:
+[0.033s] 
+[0.033s]     rclcppConfig.cmake
+[0.033s]     rclcpp-config.cmake
+[0.033s] 
+[0.033s]   Add the installation prefix of "rclcpp" to CMAKE_PREFIX_PATH or set
+[0.033s]   "rclcpp_DIR" to a directory containing one of the above files.  If "rclcpp"
+[0.033s]   provides a separate development package or SDK, be sure it has been
+[0.033s]   installed.
+[0.033s] 
+[0.033s] [0m
+[0.033s] -- Configuring incomplete, errors occurred!
+[0.034s] See also "/home/felipe/learning-based-fruit-harvesting/build/robot_manipulator/CMakeFiles/CMakeOutput.log".
+[0.034s] Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/robot_manipulator' returned '1': AMENT_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_control:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_control:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/felipe/learning-based-fruit-harvesting/src/robot_manipulator -DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator

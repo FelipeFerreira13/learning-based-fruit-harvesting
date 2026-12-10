@@ -1,0 +1,152 @@
+[0.008s] Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/robot_localization': AMENT_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/utils:/opt/ros/humble LD_LIBRARY_PATH=/home/felipe/learning-based-fruit-harvesting/install/utils/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/felipe/learning-based-fruit-harvesting/src/robot_localization -DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/robot_localization
+[0.056s] -- The C compiler identification is GNU 11.4.0
+[0.101s] -- The CXX compiler identification is GNU 11.4.0
+[0.107s] -- Detecting C compiler ABI info
+[0.170s] -- Detecting C compiler ABI info - done
+[0.175s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.176s] -- Detecting C compile features
+[0.176s] -- Detecting C compile features - done
+[0.178s] -- Detecting CXX compiler ABI info
+[0.247s] -- Detecting CXX compiler ABI info - done
+[0.252s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.252s] -- Detecting CXX compile features
+[0.252s] -- Detecting CXX compile features - done
+[0.257s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[0.376s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.523s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.528s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.535s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.546s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.560s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.615s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.619s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.721s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.748s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.791s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.809s] -- Looking for pthread.h
+[0.873s] -- Looking for pthread.h - found
+[0.873s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.943s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.944s] -- Found Threads: TRUE  
+[1.014s] -- Found rclcpp_action: 16.0.21 (/opt/ros/humble/share/rclcpp_action/cmake)
+[1.061s] -- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)
+[1.074s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.105s] -- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.121s] -- Found tf2: 0.25.24 (/opt/ros/humble/share/tf2/cmake)
+[1.132s] -- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.192s] -- Found tf2_geometry_msgs: 0.25.24 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[1.213s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.215s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.215s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.217s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.229s] -- Found utils: 0.0.0 (/home/felipe/learning-based-fruit-harvesting/install/utils/share/utils/cmake)
+[1.468s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.727s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.826s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.845s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.847s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.869s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.870s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.870s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.870s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.889s] -- Found PythonExtra: .so  
+[1.982s] -- Configuring done
+[2.032s] -- Generating done
+[2.046s] -- Build files have been written to: /home/felipe/learning-based-fruit-harvesting/build/robot_localization
+[2.063s] Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/robot_localization' returned '0': AMENT_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/utils:/opt/ros/humble LD_LIBRARY_PATH=/home/felipe/learning-based-fruit-harvesting/install/utils/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/felipe/learning-based-fruit-harvesting/src/robot_localization -DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/robot_localization
+[2.064s] Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/robot_localization': AMENT_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/utils:/opt/ros/humble LD_LIBRARY_PATH=/home/felipe/learning-based-fruit-harvesting/install/utils/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/felipe/learning-based-fruit-harvesting/install/utils/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/robot_localization -- -j16 -l16
+[2.104s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.113s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.114s] [  4%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[2.123s] [  4%] Built target ament_cmake_python_copy_robot_localization
+[2.372s] running egg_info
+[2.373s] creating robot_localization.egg-info
+[2.373s] writing robot_localization.egg-info/PKG-INFO
+[2.374s] writing dependency_links to robot_localization.egg-info/dependency_links.txt
+[2.374s] writing top-level names to robot_localization.egg-info/top_level.txt
+[2.374s] writing manifest file 'robot_localization.egg-info/SOURCES.txt'
+[2.378s] reading manifest file 'robot_localization.egg-info/SOURCES.txt'
+[2.379s] writing manifest file 'robot_localization.egg-info/SOURCES.txt'
+[2.411s] [  4%] Built target robot_localization__rs
+[2.443s] [  4%] Built target ament_cmake_python_build_robot_localization_egg
+[2.784s] [  4%] Built target robot_localization__cpp
+[2.796s] [  7%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.796s] [  7%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.800s] [  8%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.937s] [ 10%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/action/detail/sensor_command__functions.c.o[0m
+[2.941s] [ 14%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/get_angle__functions.c.o[0m
+[2.941s] [ 14%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/sensor_driver__functions.c.o[0m
+[2.941s] [ 14%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/get_button__functions.c.o[0m
+[2.941s] [ 16%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/get_data__functions.c.o[0m
+[3.123s] [ 17%] [32m[1mLinking C shared library librobot_localization__rosidl_generator_c.so[0m
+[3.224s] [ 17%] Built target robot_localization__rosidl_generator_c
+[3.243s] [ 19%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.257s] [ 20%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.258s] [ 22%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.416s] [ 23%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/get_angle__type_support.cpp.o[0m
+[3.421s] [ 25%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/get_data__type_support.cpp.o[0m
+[3.424s] [ 26%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/action/sensor_command__type_support.cpp.o[0m
+[3.429s] [ 27%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/sensor_driver__type_support.cpp.o[0m
+[3.431s] [ 29%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/get_button__type_support.cpp.o[0m
+[3.700s] [ 30%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/get_angle__type_support.cpp.o[0m
+[3.708s] [ 32%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/get_data__type_support.cpp.o[0m
+[3.708s] [ 33%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/get_button__type_support.cpp.o[0m
+[3.712s] [ 35%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/sensor_driver__type_support.cpp.o[0m
+[3.713s] [ 36%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/action/detail/sensor_command__type_support.cpp.o[0m
+[3.875s] [ 39%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/get_button__type_support.cpp.o[0m
+[3.876s] [ 39%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/get_data__type_support.cpp.o[0m
+[3.881s] [ 41%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/action/detail/dds_fastrtps/sensor_command__type_support.cpp.o[0m
+[3.881s] [ 42%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/get_angle__type_support.cpp.o[0m
+[3.884s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/sensor_driver__type_support.cpp.o[0m
+[4.102s] [ 47%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/get_angle__type_support.cpp.o[0m
+[4.102s] [ 47%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/get_data__type_support.cpp.o[0m
+[4.110s] [ 48%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/get_button__type_support.cpp.o[0m
+[4.212s] [ 51%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/sensor_driver__type_support.cpp.o[0m
+[4.212s] [ 51%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/action/sensor_command__type_support.cpp.o[0m
+[4.436s] [ 52%] [32m[1mLinking CXX shared library librobot_localization__rosidl_typesupport_c.so[0m
+[4.605s] [ 54%] [32m[1mLinking CXX shared library librobot_localization__rosidl_typesupport_cpp.so[0m
+[4.645s] [ 54%] Built target robot_localization__rosidl_typesupport_c
+[4.725s] [ 55%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/get_data__type_support_c.cpp.o[0m
+[4.728s] [ 57%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/get_angle__type_support_c.cpp.o[0m
+[4.739s] [ 58%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/get_button__type_support_c.cpp.o[0m
+[4.747s] [ 60%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/sensor_driver__type_support_c.cpp.o[0m
+[4.756s] [ 61%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/action/detail/sensor_command__type_support_c.cpp.o[0m
+[4.825s] [ 61%] Built target robot_localization__rosidl_typesupport_cpp
+[4.914s] [ 63%] [32mBuilding CXX object CMakeFiles/sensor.dir/src/sensors.cpp.o[0m
+[4.965s] [ 66%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/get_button__type_support.c.o[0m
+[4.970s] [ 66%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/sensor_driver__type_support.c.o[0m
+[4.970s] [ 67%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/get_data__type_support.c.o[0m
+[4.977s] [ 69%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/get_angle__type_support.c.o[0m
+[4.982s] [ 70%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/action/detail/sensor_command__type_support.c.o[0m
+[5.200s] [ 72%] [32m[1mLinking C shared library librobot_localization__rosidl_typesupport_introspection_c.so[0m
+[5.347s] [ 72%] Built target robot_localization__rosidl_typesupport_introspection_c
+[5.509s] [ 73%] [32m[1mLinking CXX shared library librobot_localization__rosidl_typesupport_introspection_cpp.so[0m
+[5.594s] [ 75%] [32m[1mLinking CXX shared library librobot_localization__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.786s] [ 75%] Built target robot_localization__rosidl_typesupport_introspection_cpp
+[5.923s] [ 75%] Built target robot_localization__rosidl_typesupport_fastrtps_cpp
+[6.000s] [ 76%] [32m[1mLinking CXX shared library librobot_localization__rosidl_typesupport_fastrtps_c.so[0m
+[6.112s] [ 76%] Built target robot_localization__rosidl_typesupport_fastrtps_c
+[6.137s] [ 76%] Built target robot_localization
+[6.166s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[7.191s] [ 77%] Built target robot_localization__py
+[7.216s] [ 83%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_sensor_driver_s.c.o[0m
+[7.216s] [ 83%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_get_angle_s.c.o[0m
+[7.216s] [ 83%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/action/_sensor_command_s.c.o[0m
+[7.216s] [ 83%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_get_data_s.c.o[0m
+[7.217s] [ 85%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_get_button_s.c.o[0m
+[7.377s] [ 86%] [32m[1mLinking C shared library rosidl_generator_py/robot_localization/librobot_localization__rosidl_generator_py.so[0m
+[7.426s] [ 86%] Built target robot_localization__rosidl_generator_py
+[7.452s] [ 88%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/robot_localization/_robot_localization_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[7.458s] [ 91%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_localization/_robot_localization_s.ep.rosidl_typesupport_c.c.o[0m
+[7.458s] [ 91%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/robot_localization/_robot_localization_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[7.595s] [ 92%] [32m[1mLinking C shared library rosidl_generator_py/robot_localization/robot_localization_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.612s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/robot_localization/robot_localization_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.623s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/robot_localization/robot_localization_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.653s] [ 95%] Built target robot_localization__rosidl_typesupport_fastrtps_c__pyext
+[7.667s] [ 95%] Built target robot_localization__rosidl_typesupport_c__pyext
+[7.667s] [ 95%] Built target robot_localization__rosidl_typesupport_introspection_c__pyext
+[8.470s] In file included from [01m[K/home/felipe/learning-based-fruit-harvesting/src/robot_localization/src/sensors.cpp:1[m[K:
+[8.470s] [01m[K/home/felipe/learning-based-fruit-harvesting/src/robot_localization/include/robot_localization/sensors.hpp:[m[K In member function ‘[01m[Kvoid Sensor::scanCallback(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[8.471s] [01m[K/home/felipe/learning-based-fruit-harvesting/src/robot_localization/include/robot_localization/sensors.hpp:135:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kang_diff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[8.471s]   135 |     double [01;35m[Kang_diff[m[K = (msg->angle_max - msg->angle_min);
+[8.471s]       |            [01;35m[K^~~~~~~~[m[K

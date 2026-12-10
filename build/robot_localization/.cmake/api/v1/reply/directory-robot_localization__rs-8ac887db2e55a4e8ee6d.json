@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "robot_localization__rs",
+		"source" : "/home/felipe/learning-based-fruit-harvesting/build/robot_localization/robot_localization__rs"
+	}
+}

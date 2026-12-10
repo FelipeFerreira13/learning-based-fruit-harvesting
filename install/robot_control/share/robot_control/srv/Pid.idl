@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from robot_control/srv/Pid.srv
+// generated code does not contain a copyright notice
+
+
+module robot_control {
+  module srv {
+    struct Pid_Request {
+      float p;
+
+      float i;
+
+      float d;
+
+      float i_max;
+
+      float i_min;
+    };
+    struct Pid_Response {
+      boolean status;
+    };
+  };
+};

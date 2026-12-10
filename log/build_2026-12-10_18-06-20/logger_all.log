@@ -1,0 +1,210 @@
+[0.089s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'robot_core']
+[0.089s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['robot_core'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7cb91f398280>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7cb91f363d00>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7cb91f363d00>>)
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.213s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/felipe/learning-based-fruit-harvesting'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extension 'ignore_ament_install'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extensions ['colcon_pkg']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extension 'colcon_pkg'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extensions ['colcon_meta']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extension 'python'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extensions ['python_setup_py']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(nav2_params) by extension 'python_setup_py'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extension 'ignore_ament_install'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extensions ['colcon_pkg']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extension 'colcon_pkg'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extensions ['colcon_meta']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extension 'colcon_meta'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extensions ['ros']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control) by extension 'ros'
+[0.233s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_control' with type 'ros.ament_cmake' and name 'robot_control'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_core) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_core) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_core) by extension 'ignore_ament_install'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_core) by extensions ['colcon_pkg']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_core) by extension 'colcon_pkg'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_core) by extensions ['colcon_meta']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_core) by extension 'colcon_meta'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_core) by extensions ['ros']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_core) by extension 'ros'
+[0.234s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_core' with type 'ros.ament_cmake' and name 'robot_core'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[0.234s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_cmake' and name 'robot_description'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_joints) by extensions ['ignore', 'ignore_ament_install']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_joints) by extension 'ignore'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_joints) by extension 'ignore_ament_install'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_joints) by extensions ['colcon_pkg']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_joints) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_joints) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_joints) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_joints) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_joints) by extension 'ros'
+[0.235s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_joints' with type 'ros.ament_cmake' and name 'robot_joints'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization) by extensions ['ignore', 'ignore_ament_install']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization) by extension 'ignore'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization) by extension 'ignore_ament_install'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization) by extensions ['colcon_pkg']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization) by extension 'colcon_pkg'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization) by extensions ['colcon_meta']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization) by extension 'colcon_meta'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization) by extensions ['ros']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_localization) by extension 'ros'
+[0.236s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_localization' with type 'ros.ament_cmake' and name 'robot_localization'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_manipulator) by extensions ['ignore', 'ignore_ament_install']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_manipulator) by extension 'ignore'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_manipulator) by extension 'ignore_ament_install'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_manipulator) by extensions ['colcon_pkg']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_manipulator) by extension 'colcon_pkg'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_manipulator) by extensions ['colcon_meta']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_manipulator) by extension 'colcon_meta'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_manipulator) by extensions ['ros']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_manipulator) by extension 'ros'
+[0.237s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_manipulator' with type 'ros.ament_cmake' and name 'robot_manipulator'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_sim) by extension 'ignore'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_sim) by extension 'ignore_ament_install'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_sim) by extensions ['colcon_pkg']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_sim) by extension 'colcon_pkg'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_sim) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_sim) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_sim) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_sim) by extension 'ros'
+[0.238s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_sim' with type 'ros.ament_cmake' and name 'robot_sim'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/utils) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/utils) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/utils) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/utils) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/utils) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/utils) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/utils) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/utils) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/utils) by extension 'ros'
+[0.239s] DEBUG:colcon.colcon_core.package_identification:Package 'src/utils' with type 'ros.ament_cmake' and name 'utils'
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.255s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_description' in 'src/robot_description'
+[0.255s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_sim' in 'src/robot_sim'
+[0.255s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'utils' in 'src/utils'
+[0.255s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_control' in 'src/robot_control'
+[0.255s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_localization' in 'src/robot_localization'
+[0.255s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_manipulator' in 'src/robot_manipulator'
+[0.255s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_joints' in 'src/robot_joints'
+[0.255s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.255s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.256s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 8 installed packages in /home/felipe/learning-based-fruit-harvesting/install
+[0.258s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 412 installed packages in /opt/ros/humble
+[0.259s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_args' from command line to 'None'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_target' from command line to 'None'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_clean_cache' from command line to 'False'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_clean_first' from command line to 'False'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_force_configure' from command line to 'False'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'ament_cmake_args' from command line to 'None'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'catkin_cmake_args' from command line to 'None'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.296s] DEBUG:colcon.colcon_core.verb:Building package 'robot_core' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/felipe/learning-based-fruit-harvesting/build/robot_core', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/felipe/learning-based-fruit-harvesting/install/robot_core', 'merge_install': False, 'path': '/home/felipe/learning-based-fruit-harvesting/src/robot_core', 'symlink_install': False, 'test_result_base': None}
+[0.296s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.297s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.297s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/felipe/learning-based-fruit-harvesting/src/robot_core' with build type 'ament_cmake'
+[0.297s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/felipe/learning-based-fruit-harvesting/src/robot_core'
+[0.299s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.299s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.299s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.317s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/robot_core': AMENT_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_localization:/home/felipe/learning-based-fruit-harvesting/install/robot_control:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_localization:/home/felipe/learning-based-fruit-harvesting/install/robot_control:/home/felipe/learning-based-fruit-harvesting/install/utils:/home/felipe/learning-based-fruit-harvesting/install/robot_sim:/home/felipe/learning-based-fruit-harvesting/install/robot_description:/opt/ros/humble LD_LIBRARY_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib:/home/felipe/learning-based-fruit-harvesting/install/robot_localization/lib:/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib:/home/felipe/learning-based-fruit-harvesting/install/utils/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/Xilinx/14.7/ISE_DS/ISE/lib/lin64:/opt/Xilinx/14.7/ISE_DS/ISE/smartmodel/lin64/installed_lin64/lib:/opt/Xilinx/14.7/ISE_DS/ISE/sysgen/lib:/opt/Xilinx/14.7/ISE_DS/EDK/lib/lin64:/opt/Xilinx/14.7/ISE_DS/common/lib/lin64 PYTHONPATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/robot_localization/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/felipe/learning-based-fruit-harvesting/src/robot_core -DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/robot_core
+[0.993s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/robot_core' returned '0': AMENT_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_localization:/home/felipe/learning-based-fruit-harvesting/install/robot_control:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_localization:/home/felipe/learning-based-fruit-harvesting/install/robot_control:/home/felipe/learning-based-fruit-harvesting/install/utils:/home/felipe/learning-based-fruit-harvesting/install/robot_sim:/home/felipe/learning-based-fruit-harvesting/install/robot_description:/opt/ros/humble LD_LIBRARY_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib:/home/felipe/learning-based-fruit-harvesting/install/robot_localization/lib:/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib:/home/felipe/learning-based-fruit-harvesting/install/utils/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/Xilinx/14.7/ISE_DS/ISE/lib/lin64:/opt/Xilinx/14.7/ISE_DS/ISE/smartmodel/lin64/installed_lin64/lib:/opt/Xilinx/14.7/ISE_DS/ISE/sysgen/lib:/opt/Xilinx/14.7/ISE_DS/EDK/lib/lin64:/opt/Xilinx/14.7/ISE_DS/common/lib/lin64 PYTHONPATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/robot_localization/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/felipe/learning-based-fruit-harvesting/src/robot_core -DCMAKE_INSTALL_PREFIX=/home/felipe/learning-based-fruit-harvesting/install/robot_core
+[0.994s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/felipe/learning-based-fruit-harvesting/build/robot_core': AMENT_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_localization:/home/felipe/learning-based-fruit-harvesting/install/robot_control:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_localization:/home/felipe/learning-based-fruit-harvesting/install/robot_control:/home/felipe/learning-based-fruit-harvesting/install/utils:/home/felipe/learning-based-fruit-harvesting/install/robot_sim:/home/felipe/learning-based-fruit-harvesting/install/robot_description:/opt/ros/humble LD_LIBRARY_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib:/home/felipe/learning-based-fruit-harvesting/install/robot_localization/lib:/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib:/home/felipe/learning-based-fruit-harvesting/install/utils/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/Xilinx/14.7/ISE_DS/ISE/lib/lin64:/opt/Xilinx/14.7/ISE_DS/ISE/smartmodel/lin64/installed_lin64/lib:/opt/Xilinx/14.7/ISE_DS/ISE/sysgen/lib:/opt/Xilinx/14.7/ISE_DS/EDK/lib/lin64:/opt/Xilinx/14.7/ISE_DS/common/lib/lin64 PYTHONPATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/robot_localization/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/robot_core -- -j16 -l16
+[1.464s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/felipe/learning-based-fruit-harvesting/build/robot_core' returned '2': AMENT_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_localization:/home/felipe/learning-based-fruit-harvesting/install/robot_control:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator:/home/felipe/learning-based-fruit-harvesting/install/robot_localization:/home/felipe/learning-based-fruit-harvesting/install/robot_control:/home/felipe/learning-based-fruit-harvesting/install/utils:/home/felipe/learning-based-fruit-harvesting/install/robot_sim:/home/felipe/learning-based-fruit-harvesting/install/robot_description:/opt/ros/humble LD_LIBRARY_PATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/lib:/home/felipe/learning-based-fruit-harvesting/install/robot_localization/lib:/home/felipe/learning-based-fruit-harvesting/install/robot_control/lib:/home/felipe/learning-based-fruit-harvesting/install/utils/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/Xilinx/14.7/ISE_DS/ISE/lib/lin64:/opt/Xilinx/14.7/ISE_DS/ISE/smartmodel/lin64/installed_lin64/lib:/opt/Xilinx/14.7/ISE_DS/ISE/sysgen/lib:/opt/Xilinx/14.7/ISE_DS/EDK/lib/lin64:/opt/Xilinx/14.7/ISE_DS/common/lib/lin64 PYTHONPATH=/home/felipe/learning-based-fruit-harvesting/install/robot_manipulator/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/robot_localization/local/lib/python3.10/dist-packages:/home/felipe/learning-based-fruit-harvesting/install/robot_control/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/felipe/learning-based-fruit-harvesting/build/robot_core -- -j16 -l16
+[1.464s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_core)
+[1.466s] Level 1:colcon.colcon_core.environment:checking '/home/felipe/learning-based-fruit-harvesting/install/robot_core' for CMake module files
+[1.466s] Level 1:colcon.colcon_core.environment:checking '/home/felipe/learning-based-fruit-harvesting/install/robot_core' for CMake config files
+[1.467s] Level 1:colcon.colcon_core.environment:checking '/home/felipe/learning-based-fruit-harvesting/install/robot_core/bin'
+[1.467s] Level 1:colcon.colcon_core.environment:checking '/home/felipe/learning-based-fruit-harvesting/install/robot_core/lib/pkgconfig/robot_core.pc'
+[1.467s] Level 1:colcon.colcon_core.environment:checking '/home/felipe/learning-based-fruit-harvesting/install/robot_core/lib/python3.10/site-packages'
+[1.467s] Level 1:colcon.colcon_core.environment:checking '/home/felipe/learning-based-fruit-harvesting/install/robot_core/bin'
+[1.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/package.ps1'
+[1.468s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/package.dsv'
+[1.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/package.sh'
+[1.469s] INFO:colcon.colcon_core.shell:Creating package script '/home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/package.bash'
+[1.469s] INFO:colcon.colcon_core.shell:Creating package script '/home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/package.zsh'
+[1.470s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/felipe/learning-based-fruit-harvesting/install/robot_core/share/colcon-core/packages/robot_core)
+[1.480s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.480s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.480s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[1.481s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.485s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.485s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.485s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.488s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[1.488s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.489s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/felipe/learning-based-fruit-harvesting/install/local_setup.ps1'
+[1.490s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/felipe/learning-based-fruit-harvesting/install/_local_setup_util_ps1.py'
+[1.491s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/felipe/learning-based-fruit-harvesting/install/setup.ps1'
+[1.492s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/felipe/learning-based-fruit-harvesting/install/local_setup.sh'
+[1.492s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/felipe/learning-based-fruit-harvesting/install/_local_setup_util_sh.py'
+[1.493s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/felipe/learning-based-fruit-harvesting/install/setup.sh'
+[1.493s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/felipe/learning-based-fruit-harvesting/install/local_setup.bash'
+[1.494s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/felipe/learning-based-fruit-harvesting/install/setup.bash'
+[1.494s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/felipe/learning-based-fruit-harvesting/install/local_setup.zsh'
+[1.495s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/felipe/learning-based-fruit-harvesting/install/setup.zsh'

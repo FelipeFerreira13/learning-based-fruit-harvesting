@@ -1,0 +1,5 @@
+In file included from [01m[K/home/felipe/learning-based-fruit-harvesting/src/robot_localization/src/sensors.cpp:1[m[K:
+[01m[K/home/felipe/learning-based-fruit-harvesting/src/robot_localization/include/robot_localization/sensors.hpp:[m[K In member function ‘[01m[Kvoid Sensor::scanCallback(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/felipe/learning-based-fruit-harvesting/src/robot_localization/include/robot_localization/sensors.hpp:135:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kang_diff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  135 |     double [01;35m[Kang_diff[m[K = (msg->angle_max - msg->angle_min);
+      |            [01;35m[K^~~~~~~~[m[K

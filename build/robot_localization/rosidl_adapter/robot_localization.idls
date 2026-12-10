@@ -1,0 +1,5 @@
+/home/felipe/learning-based-fruit-harvesting/build/robot_localization/rosidl_adapter/robot_localization:srv/GetData.idl
+/home/felipe/learning-based-fruit-harvesting/build/robot_localization/rosidl_adapter/robot_localization:srv/GetAngle.idl
+/home/felipe/learning-based-fruit-harvesting/build/robot_localization/rosidl_adapter/robot_localization:srv/GetButton.idl
+/home/felipe/learning-based-fruit-harvesting/build/robot_localization/rosidl_adapter/robot_localization:srv/SensorDriver.idl
+/home/felipe/learning-based-fruit-harvesting/build/robot_localization/rosidl_adapter/robot_localization:action/SensorCommand.idl

@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from robot_localization/srv/GetData.srv
+// generated code does not contain a copyright notice
+
+
+module robot_localization {
+  module srv {
+    struct GetData_Request {
+      string sensor;
+    };
+    struct GetData_Response {
+      float data;
+    };
+  };
+};

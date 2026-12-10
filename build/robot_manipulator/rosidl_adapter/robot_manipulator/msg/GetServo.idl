@@ -1,0 +1,14 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from robot_manipulator/msg/GetServo.msg
+// generated code does not contain a copyright notice
+
+
+module robot_manipulator {
+  module msg {
+    struct GetServo {
+      sequence<string> servo;
+
+      sequence<double> angle;
+    };
+  };
+};

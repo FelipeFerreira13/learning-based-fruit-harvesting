@@ -1,0 +1,45 @@
+[ 25%] Built target procedures
+[ 50%] Built target definition
+[ 75%] Built target main_task
+[35m[1mConsolidate compiler generated dependencies of target main[0m
+[100%] Built target main
+-- Install configuration: ""
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/include
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/include/robot_core
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/include/robot_core/utils
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/include/robot_core/utils/core.hpp
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/lib/libdefinition.a
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/lib/libprocedures.a
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/lib/libmain_task.a
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/lib/robot_core/main
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/launch
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/launch/avoidance.launch.py
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/launch/control_launch.py
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/maps
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/maps/empty.yaml
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/maps/create_map.py
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/maps/empty.pgm
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/rviz
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/rviz/rviz_viewer.rviz
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/config
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/config/params.yaml
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/ament_index/resource_index/package_run_dependencies/robot_core
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/ament_index/resource_index/parent_prefix_path/robot_core
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/environment/ament_prefix_path.sh
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/environment/path.sh
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/environment/path.dsv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/local_setup.bash
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/local_setup.sh
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/local_setup.zsh
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/local_setup.dsv
+-- Installing: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/package.dsv
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/ament_index/resource_index/packages/robot_core
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/cmake/export_robot_coreExport.cmake
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/cmake/export_robot_coreExport-noconfig.cmake
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/cmake/robot_coreConfig.cmake
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/cmake/robot_coreConfig-version.cmake
+-- Up-to-date: /home/felipe/learning-based-fruit-harvesting/install/robot_core/share/robot_core/package.xml

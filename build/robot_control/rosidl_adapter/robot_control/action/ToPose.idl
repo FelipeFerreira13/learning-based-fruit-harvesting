@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from robot_control/action/ToPose.action
+// generated code does not contain a copyright notice
+
+
+module robot_control {
+  module action {
+    @verbatim (language="comment", text=
+      "Request")
+    struct ToPose_Goal {
+      double x;
+
+      double y;
+
+      double theta;
+    };
+    struct ToPose_Result {
+      @verbatim (language="comment", text=
+        "Result")
+      boolean success;
+    };
+    struct ToPose_Feedback {
+      @verbatim (language="comment", text=
+        "Feedback")
+      boolean goal_reached;
+
+      double heading_error;
+    };
+  };
+};

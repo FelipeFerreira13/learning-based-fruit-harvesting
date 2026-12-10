@@ -1,0 +1,8 @@
+{
+  "package_name": "robot_manipulator",
+  "non_idl_tuples": [
+    "/home/felipe/learning-based-fruit-harvesting/src/robot_manipulator:action/OmsCommand.action",
+    "/home/felipe/learning-based-fruit-harvesting/src/robot_manipulator:srv/SetServo.srv",
+    "/home/felipe/learning-based-fruit-harvesting/src/robot_manipulator:msg/GetServo.msg"
+  ]
+}
