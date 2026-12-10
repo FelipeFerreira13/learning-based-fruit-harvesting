@@ -1,2 +1,0 @@
-/usr/bin/ar qc libprocedures.a CMakeFiles/procedures.dir/src/utils/procedures.cpp.o
-/usr/bin/ranlib libprocedures.a

@@ -1,8 +1,0 @@
-{
-  "package_name": "utils",
-  "non_idl_tuples": [
-    "/home/felipe/learning-based-fruit-harvesting/src/utils:srv/Float32.srv",
-    "/home/felipe/learning-based-fruit-harvesting/src/utils:srv/Int32.srv",
-    "/home/felipe/learning-based-fruit-harvesting/src/utils:srv/Pose.srv"
-  ]
-}

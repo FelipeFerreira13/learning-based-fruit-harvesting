@@ -1,5 +1,0 @@
-/home/felipe/learning-based-fruit-harvesting/build/robot_control/rosidl_adapter/robot_control:srv/CancelToPose.idl
-/home/felipe/learning-based-fruit-harvesting/build/robot_control/rosidl_adapter/robot_control:action/ToPose.idl
-/home/felipe/learning-based-fruit-harvesting/build/robot_control/rosidl_adapter/robot_control:srv/SetSpeed.idl
-/home/felipe/learning-based-fruit-harvesting/build/robot_control/rosidl_adapter/robot_control:srv/GetEncoder.idl
-/home/felipe/learning-based-fruit-harvesting/build/robot_control/rosidl_adapter/robot_control:srv/Pid.idl

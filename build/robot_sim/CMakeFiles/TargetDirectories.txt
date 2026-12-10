@@ -1,9 +1,0 @@
-/home/felipe/learning-based-fruit-harvesting/build/robot_sim/CMakeFiles/uninstall.dir
-/home/felipe/learning-based-fruit-harvesting/build/robot_sim/CMakeFiles/robot_sim_uninstall.dir
-/home/felipe/learning-based-fruit-harvesting/build/robot_sim/CMakeFiles/test.dir
-/home/felipe/learning-based-fruit-harvesting/build/robot_sim/CMakeFiles/edit_cache.dir
-/home/felipe/learning-based-fruit-harvesting/build/robot_sim/CMakeFiles/rebuild_cache.dir
-/home/felipe/learning-based-fruit-harvesting/build/robot_sim/CMakeFiles/list_install_components.dir
-/home/felipe/learning-based-fruit-harvesting/build/robot_sim/CMakeFiles/install.dir
-/home/felipe/learning-based-fruit-harvesting/build/robot_sim/CMakeFiles/install/local.dir
-/home/felipe/learning-based-fruit-harvesting/build/robot_sim/CMakeFiles/install/strip.dir
