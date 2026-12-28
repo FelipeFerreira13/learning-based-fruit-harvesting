@@ -46,7 +46,7 @@ Controller::Controller() :
 
     twist_pub_ = this->create_publisher<geometry_msgs::msg::Twist>("robot/twist", 10);
 
-    speed_client_ = this->create_client<robot_control::srv::SetSpeed>  ("motor/set_motor_speed");
+    speed_pub_ = this->create_publisher<robot_control::msg::SetSpeed>("motor/set_motor_speed", 10);
 
     pid_service_ = this->create_service<robot_control::srv::Pid>(
         "motor/pid", 
@@ -115,19 +115,19 @@ void Controller::cmdVelCallback(const geometry_msgs::msg::Twist::SharedPtr msg) 
             wheels_cmd[b_] = 0;
         }
         
-        auto wheels = std::make_shared<robot_control::srv::SetSpeed::Request>();
+        robot_control::msg::SetSpeed wheels;
     
-        wheels->motor = l_;
-        wheels->speed = wheels_cmd[l_] /= three_wheels_kim.max_motor_speed_;
-        speed_client_->async_send_request( wheels );
+        wheels.motor = l_;
+        wheels.speed = wheels_cmd[l_] /= three_wheels_kim.max_motor_speed_;
+        speed_pub_->publish(wheels);
 
-        wheels->motor = r_;
-        wheels->speed = wheels_cmd[r_] /= three_wheels_kim.max_motor_speed_;
-        speed_client_->async_send_request( wheels );
+        wheels.motor = r_;
+        wheels.speed = wheels_cmd[r_] /= three_wheels_kim.max_motor_speed_;
+        speed_pub_->publish(wheels);
         
-        wheels->motor = b_;
-        wheels->speed = wheels_cmd[b_] /= three_wheels_kim.max_motor_speed_;
-        speed_client_->async_send_request( wheels );
+        wheels.motor = b_;
+        wheels.speed = wheels_cmd[b_] /= three_wheels_kim.max_motor_speed_;
+        speed_pub_->publish(wheels);
 
     }else if( kinematics_ == "diff_drive" ){
         DifferentialSpeeds wheel_vels = differential_kim.inverse(twist);
@@ -146,17 +146,17 @@ void Controller::cmdVelCallback(const geometry_msgs::msg::Twist::SharedPtr msg) 
             wheels_cmd[r_] = 0;
         }
         
-        auto wheels = std::make_shared<robot_control::srv::SetSpeed::Request>();
+        robot_control::msg::SetSpeed wheels;
 
         // RCLCPP_INFO(this->get_logger(), "dl=%.3f cl=%.3f pid=%.2f dt=%.2f", wheel_vels.left, differential_vel.left, wheels_cmd[l_], dt);
     
-        wheels->motor = l_;
-        wheels->speed = wheels_cmd[l_] /= differential_kim.max_motor_speed_;
-        speed_client_->async_send_request( wheels );
+        wheels.motor = l_;
+        wheels.speed = wheels_cmd[l_] /= differential_kim.max_motor_speed_;
+        speed_pub_->publish(wheels);
 
-        wheels->motor = r_;
-        wheels->speed = wheels_cmd[r_] /= differential_kim.max_motor_speed_;
-        speed_client_->async_send_request( wheels );
+        wheels.motor = r_;
+        wheels.speed = wheels_cmd[r_] /= differential_kim.max_motor_speed_;
+        speed_pub_->publish(wheels);
     }
 }
 

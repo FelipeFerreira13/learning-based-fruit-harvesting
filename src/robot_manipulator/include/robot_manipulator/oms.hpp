@@ -16,7 +16,7 @@
 #include "std_msgs/msg/float32.hpp"
 #include "std_msgs/msg/float32_multi_array.hpp"
 
-#include "robot_control/srv/set_speed.hpp"
+#include "robot_control/msg/set_speed.hpp"
 
 #include "robot_manipulator/action/oms_command.hpp"
 
@@ -82,7 +82,7 @@ class Oms: public rclcpp::Node
         rclcpp::Subscription<std_msgs::msg::Bool>::SharedPtr limit_low_sub_;
         rclcpp::Subscription<std_msgs::msg::Bool>::SharedPtr stop_button_sub_;
 
-        rclcpp::Client<robot_control::srv::SetSpeed>::SharedPtr speed_client_;
+        rclcpp::Publisher<robot_control::msg::SetSpeed>::SharedPtr speed_pub_;
 
         rclcpp_action::Server<OmsCommand>::SharedPtr action_server_;
 

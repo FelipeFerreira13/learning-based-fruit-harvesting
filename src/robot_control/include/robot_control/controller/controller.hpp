@@ -13,7 +13,7 @@
 
 #include "robot_control/odometry/odometry.hpp"
 
-#include "robot_control/srv/set_speed.hpp"
+#include "robot_control/msg/set_speed.hpp"
 #include "robot_control/srv/get_encoder.hpp"
 #include "robot_control/srv/pid.hpp"
 
@@ -40,7 +40,7 @@ private:
     rclcpp::Subscription<std_msgs::msg::Float32MultiArray>::SharedPtr enc_sub_; 
     rclcpp::Subscription<std_msgs::msg::Bool>::SharedPtr stop_button_sub_;
     rclcpp::Publisher<geometry_msgs::msg::Twist>::SharedPtr twist_pub_;
-    rclcpp::Client<robot_control::srv::SetSpeed>::SharedPtr speed_client_;
+    rclcpp::Publisher<robot_control::msg::SetSpeed>::SharedPtr speed_pub_;
     rclcpp::Service<robot_control::srv::Pid>::SharedPtr pid_service_;
 
 

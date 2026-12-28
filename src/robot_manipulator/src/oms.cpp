@@ -38,7 +38,7 @@ Oms::Oms() : Node("manipulator_server") {
     stop_button_sub_  = this->create_subscription<std_msgs::msg::Bool>("/robot/button/stop/raw", 10, 
         std::bind(&Oms::stop_Callback, this, std::placeholders::_1));
 
-    speed_client_ = this->create_client<robot_control::srv::SetSpeed>("motor/set_motor_speed");
+    speed_pub_ = this->create_publisher<robot_control::msg::SetSpeed>("motor/set_motor_speed", 10);
 
     RCLCPP_INFO(this->get_logger(), "OMS action server ready");
 
@@ -96,16 +96,16 @@ void Oms::oms_drive( const std::shared_ptr<GoalHandleOms> goal_handle,
         
     RCLCPP_INFO(this->get_logger(), "Desired Height is %f", desired_height);
 
-    auto speed = std::make_shared<robot_control::srv::SetSpeed::Request>();
+    robot_control::msg::SetSpeed speed;
 
     auto feedback = std::make_shared<OmsCommand::Feedback>();
 
     rclcpp::Rate rate(50);
     do{
         if (goal_handle->is_canceling()){
-                speed->motor = e_;
-                speed->speed = 0;
-                speed_client_->async_send_request( speed );
+                speed.motor = e_;
+                speed.speed = 0;
+                speed_pub_->publish(speed);
                 result->success = false;
                 goal_handle->canceled(result);
                 return;
@@ -150,7 +150,7 @@ void Oms::oms_drive( const std::shared_ptr<GoalHandleOms> goal_handle,
         desired_speed = std::max( std::min( desired_speed, max_speed ), -1 * max_speed );
         if( std::abs(elev_diff) < tolerance ){ desired_speed = 0; }
 
-        if ( !stop ){  // Stop the Motors when the Stop Button is pressed
+        if ( !stop && false){  // Stop the Motors when the Stop Button is pressed
             
             // hardware->StopActuators();
 
@@ -158,9 +158,9 @@ void Oms::oms_drive( const std::shared_ptr<GoalHandleOms> goal_handle,
 
             pid.reset();
 
-            speed->motor = e_;
-            speed->speed = 0;
-            speed_client_->async_send_request( speed );
+            speed.motor = e_;
+            speed.speed = 0;
+            speed_pub_->publish(speed);
 
             elapsed_time = 0;
         }else{
@@ -172,9 +172,9 @@ void Oms::oms_drive( const std::shared_ptr<GoalHandleOms> goal_handle,
 
             RCLCPP_INFO(this->get_logger(), "height %f d_s %f c_s %f pid_s %f", height, desired_speed, elevatorVelocity, pid_speed);
 
-            speed->motor = e_;
-            speed->speed = pid_speed / max_motor_speed;
-            speed_client_->async_send_request( speed );
+            speed.motor = e_;
+            speed.speed = pid_speed / max_motor_speed;
+            speed_pub_->publish(speed);
         }
         
         elapsed_time = elapsed_time + delta_time;
@@ -193,9 +193,9 @@ void Oms::oms_drive( const std::shared_ptr<GoalHandleOms> goal_handle,
 
     }while( desired_speed != 0 );
 
-    speed->motor = e_;
-    speed->speed = 0;
-    speed_client_->async_send_request( speed );
+    speed.motor = e_;
+    speed.speed = 0;
+    speed_pub_->publish(speed);
 
     result->success = true;
     result->final_height = height;
@@ -207,10 +207,10 @@ void Oms::oms_reset( const std::shared_ptr<GoalHandleOms> goal_handle,
 {
     RCLCPP_INFO(this->get_logger(), "Oms Reset started");
 
-    auto speed = std::make_shared<robot_control::srv::SetSpeed::Request>();
+    robot_control::msg::SetSpeed speed;
     auto feedback = std::make_shared<OmsCommand::Feedback>();
 
-    speed->motor = e_;
+    speed.motor = e_;
 
     double h = height;
 
@@ -222,8 +222,8 @@ void Oms::oms_reset( const std::shared_ptr<GoalHandleOms> goal_handle,
     do{
         if (goal_handle->is_canceling())
             {
-                speed->speed = 0;
-                speed_client_->async_send_request( speed );
+                speed.speed = 0;
+                speed_pub_->publish(speed);
                 result->success = false;
                 goal_handle->canceled(result);
                 return;
@@ -235,18 +235,18 @@ void Oms::oms_reset( const std::shared_ptr<GoalHandleOms> goal_handle,
             stop  = stop_state;
         }
 
-        if( !stop ){
-            speed->speed = 0;
+        if( !stop && false ){
+            speed.speed = 0;
             h = height;
         }else if( direction == 1 ){
-            speed->speed = 0.4;
+            speed.speed = 0.4;
             h = high_height;
         }else if( direction == -1 ){
-            speed->speed = -0.2;
+            speed.speed = -0.2;
             h = low_height;
         }
 
-        speed_client_->async_send_request( speed );
+        speed_pub_->publish(speed);
 
         feedback->state = "RESETTING";
         feedback->current_height = height;

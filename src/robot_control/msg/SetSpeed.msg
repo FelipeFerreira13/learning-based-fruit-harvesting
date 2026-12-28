@@ -1,4 +1,2 @@
 int32 motor
 float32 speed
----
-bool status

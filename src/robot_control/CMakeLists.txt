@@ -31,7 +31,7 @@ find_package(utils REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/CancelToPose.srv"
   "action/ToPose.action"
-  "srv/SetSpeed.srv"
+  "msg/SetSpeed.msg"
   "srv/GetEncoder.srv"
   "srv/Pid.srv"
   DEPENDENCIES
