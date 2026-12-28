@@ -81,11 +81,14 @@ control_server:
         frame_id: "sharp_link"  # TF frame for the Range message
         
     dio:
-      enabled: false
-      sensors: ["dio"]
-      dio:
-        pin: 15
-        type: "output"  # "input" or "output"
+      enabled: true
+      sensors: ["limit_low", "limit_high"]
+      limit_low:
+        pin: 8
+        type: "input"  # "input" or "output"
+      limit_high:
+        pin: 9
+        type: "input"  # "input" or "output"
 
     # -------------------------------------------------------------------------
     # Gamepad — joystick/gamepad input to cmd_vel
